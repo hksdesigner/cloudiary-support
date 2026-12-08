@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 · Privacy Policy — 云图鉴 Cloudiary</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f8f8;
+      --card: #ffffff;
+      --ink: #1a1e26;
+      --muted: #636b78;
+      --accent: #1c94ff;
+      --border: rgba(0, 0, 0, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14161a;
+        --card: #1d2026;
+        --ink: #eef0f4;
+        --muted: #9aa3b2;
+        --accent: #52adff;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    h1 { margin: 0; font-size: 28px; }
+    .subtitle { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+    .nav { display: inline-flex; gap: 8px; }
+    .nav a {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 12px; font-size: 20px; }
+    h3 { margin: 18px 0 6px; font-size: 15px; }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    a.link { color: var(--accent); text-decoration: none; }
+    a.link:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>隐私政策 / Privacy Policy</h1>
+        <p class="subtitle">云图鉴 Cloudiary · 更新日期：2026-12-08</p>
+      </div>
+      <nav class="nav">
+        <a href="./index.html">支持首页</a>
+        <a href="#zh">中文</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <section id="zh" class="card">
+      <h2>云图鉴 Cloudiary 隐私政策</h2>
+      <p>本政策说明云图鉴 Cloudiary 在你使用 Apple 账号登录、拍摄与导入照片、联网识别云类、使用小组件及管理本地收藏时如何处理信息。</p>
+
+      <h3>一、我们收集的账号信息</h3>
+      <p>使用「通过 Apple 登录」时，云图鉴仅获取 Apple 返回的唯一用户标识符及你选择共享的邮箱（含 Apple 隐藏邮件地址），并加密保存在本机系统钥匙串（Keychain）中，用于维持登录状态及区分账号识别额度。我们不收集你的手机号或短信验证码。</p>
+
+      <h3>二、相机、照片与位置权限</h3>
+      <p>相机权限用于拍摄天空照片；照片权限用于导入你选择的单张照片、读取可用拍摄时间，以及将原图或云朵小票保存到系统相册；位置权限仅用于在本机记录大致城市/区域观测地点。关闭位置权限不影响拍摄、识别与收藏。</p>
+
+      <h3>三、联网云类识别处理</h3>
+      <p>当你发起云类识别时，云图鉴会将缩小后的单张天空照片（最长边 1600 像素）经加密连接发送至云图鉴识别网关及第三方多模态模型服务进行单次分类。识别请求不会附带你的精确位置坐标，云图鉴识别网关在内存中完成处理且不落盘保存你的原图。</p>
+
+      <h3>四、本机存储、iCloud 备份与小组件共享</h3>
+      <p>你的收藏记录、草稿与照片原图默认保存在本机 App 私有目录（Core Data 与 Application Support）。当你主动开启「设置 → iCloud同步」时，收藏记录与照片会加密同步至你个人 Apple 账号下的 iCloud 私人数据库（CloudKit Private Database），开发者无法访问你的私人云端数据。为了支持桌面与锁屏小组件，应用会通过本机 App Group 共享必要的照片缩略图预览与语言设置。</p>
+
+      <h3>五、数据删除与权限管理</h3>
+      <p>你可以在收藏中随时删除单张观测记录，或在「设置 → 我的账号」中执行退出登录或删除账号（系统相册中已保存的照片保留在系统相册内，由你自行管理）。你也可随时在 iOS「设置」中撤销相机、照片、位置权限或撤销 Apple 登录授权。</p>
+
+      <h3>六、联系我们</h3>
+      <p>如对本隐私政策有任何疑问，请通过邮件联系：<a class="link" href="mailto:hks.designer@gmail.com">hks.designer@gmail.com</a>。</p>
+    </section>
+
+    <section id="en" class="card" lang="en">
+      <h2>Cloudiary Privacy Policy</h2>
+      <p>This policy explains how Cloudiary handles information when you sign in with Apple, capture or import photos, identify clouds online, use widgets, and manage your local collection.</p>
+
+      <h3>1. Account information</h3>
+      <p>When you use Sign in with Apple, Cloudiary receives only Apple's unique user identifier and any email address you choose to share (including Hide My Email relay addresses), stored securely in your device Keychain to maintain your session and quota state. We do not collect phone numbers or SMS codes.</p>
+
+      <h3>2. Camera, Photos, and Location permissions</h3>
+      <p>Camera access lets you capture sky photos. Photos access lets you import a selected photo, read available capture timestamps, and save originals or receipt cards to your Photo Library. Location access is used only on-device to record an approximate observation place and is optional.</p>
+
+      <h3>3. Online cloud recognition</h3>
+      <p>When you request cloud identification, Cloudiary sends a resized copy of the photo (up to 1600 px on the long edge) over an encrypted connection to the Cloudiary recognition gateway and its multimodal AI provider for single-shot classification. Precise location coordinates are not sent, and the gateway processes images in memory without saving originals to disk.</p>
+
+      <h3>4. Local storage, iCloud backup, and widgets</h3>
+      <p>Your collections, drafts, and original photos are stored locally in the app's private container (Core Data and Application Support). If you enable Settings → iCloud Sync, your collection and photos sync to your personal CloudKit Private Database, which the developer cannot access. To power widgets, only necessary thumbnails and language settings are shared via the device's App Group.</p>
+
+      <h3>5. Deleting data and managing permissions</h3>
+      <p>You can delete individual observations in your collection or sign out / delete your account in Settings → My Account (photos already saved to the system Photos app remain there under your control). You can also revoke Camera, Photos, Location, or Sign in with Apple permissions anytime in iOS Settings.</p>
+
+      <h3>6. Contact</h3>
+      <p>If you have any questions about this Privacy Policy, please contact <a class="link" href="mailto:hks.designer@gmail.com">hks.designer@gmail.com</a>.</p>
+    </section>
+
+    <footer>© 2026 Cloudiary · <a class="link" href="./terms.html">用户协议 / Terms of Use</a></footer>
+  </main>
+</body>
+</html>
