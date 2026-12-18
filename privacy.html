@@ -168,44 +168,79 @@
       </div>
       <section>
         <h2>引言</h2>
-        <p>这份政策说明云图鉴 Cloudiary 如何处理你的照片、位置和账号信息，以及你可以怎样管理这些信息。</p>
+        <p>一张天空照片可能记录拍摄时间、地点和画面中的人。这份政策说明 Cloudiary 如何处理这些信息、哪些操作会把数据发出设备，以及你可以怎样管理或删除数据。隐私问题请联系 Cloudiary。</p>
+        <p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
       </section>
       <section id="zh-ai">
         <h2>一、AI 识别与照片分享</h2>
-        <p><strong>谁会收到照片？</strong> 当你主动选择识别或重试时，应用会将所选的单张照片缩小，加密发送到 Cloudiary 识别网关，再由网关转给<strong>阿里云通义千问</strong>，用于识别云类和大气光学现象，并生成照片赏析。</p>
-        <p><strong>AI 识别是可选的。</strong> 仅拍摄、导入、加入待归类或手动归类，都不会把照片发送给识别服务。iCloud 同步由你另行设置。</p>
-        <p><strong>照片里有哪些信息？</strong> 上传的是最长边不超过 1600 像素的 JPEG。画面可能包含预览边缘之外的内容，也可能看得清人脸、门牌或文字。识别请求不另附精确位置坐标。</p>
-        <p><strong>还会发送什么？</strong> 网关会收到会话凭证、请求编号、分类目录版本、应用语言和适用的订阅交易凭证。模型会收到照片和包含语言要求的识别指令，不会收到你的账号或交易凭证。</p>
-        <p><strong>重试时会怎样？</strong> 重试会再次上传这张照片。网关可直接返回已有结果。需要重试或复核时，网关可能再次把同一张照片发给通义千问。</p>
-        <p><strong>会保留多久？</strong> 网关在处理时可能使用临时文件，不把照片存入识别记录。为便于重试，网关会缓存图片摘要、分类结果和赏析，<strong>缓存 24 小时后失效</strong>，网关会在处理后续请求时清理。用量记录和诊断日志另行保存。阿里云如何留存数据取决于其适用的服务条款和配置。</p>
+        <p><strong>是否识别由你决定。</strong> 仅拍摄、导入、加入待归类或手动归类，不会向识别服务发送照片。iCloud 同步另行设置。登录或接受使用条款不代替分享个人信息所需的单独许可。</p>
+        <p><strong>主动识别或重试时</strong>，应用将所选单张照片的缩小副本加密发送到 Cloudiary 网关，由网关交给第三方 AI 识别服务，识别云类和大气光学现象并生成照片赏析。<strong>接收方、传输内容和联系方式见<a href="#zh-providers">第二节的第三方服务清单</a>。</strong></p>
+        <p><strong>先检查整张照片。</strong> 上传的是按完整画幅重新生成的 JPEG，最长边不超过 1600 像素，不附原文件或单独的精确定位坐标。画面可能超出预览范围，仍可看清人脸、门牌或文字。</p>
+        <p>重试会再次上传这张照片。网关可从缓存返回结果，也可能为重试或复核再次把同一张照片交给识别服务。结果缓存与其他记录的保存条件见第五节。</p>
+      </section>
+      <section id="zh-providers">
+        <h2>二、Cloudiary 网关与第三方服务清单</h2>
+        <p><strong>Cloudiary 识别网关</strong>由我们管理。登录时，网关验证 Apple 身份凭证。识别时，它接收照片副本、会话凭证、请求编号、分类目录版本、应用语言和适用的签名交易，核对账号、订阅与次数，转发识别请求并返回结果。网关使用阿里云的云计算基础设施。</p>
+        <p><strong>第三方 AI 识别服务 · 阿里云通义千问（百炼）。</strong> 你发起识别或重试且需要调用模型时，网关将上述单张 JPEG、识别指令、语言要求和必要的候选分类发给该服务，用于识别、复核及生成赏析。模型请求不包含你的账号或交易凭证。</p>
+        <p><a href="https://help.aliyun.com/zh/model-studio/privacy-notice">阿里云百炼隐私说明</a> · <a href="https://www.aliyun.com/contact">联系阿里云</a></p>
+        <p><strong>通过 Apple 登录与 App Store。</strong> 登录时，Apple 提供账号标识、身份凭证及你选择共享的邮箱。购买、续费或恢复时，Apple 处理付款，应用和网关使用账号关联标识、签名交易及订阅状态确认权益。</p>
+        <p><strong>Apple iCloud 与地图。</strong> 启用同步后，你的 iCloud 私人数据库加密保存你选择同步的照片和记录。显示地图、查询地名或足迹城市时，Apple 地图可能处理地图区域、坐标或地点文字。</p>
+        <p><a href="https://www.apple.com.cn/legal/privacy/szh/">Apple 隐私政策</a> · <a href="https://www.apple.com/legal/privacy/contact/">联系 Apple 隐私团队</a></p>
+        <p><strong>地名查询备用服务 BigDataCloud Pty Ltd。</strong> Apple 地图未能返回所需地名时，应用可能将四舍五入至小数点后两位的经纬度和语言选项发给该服务，查询大致地点。坐标可能来自导入照片或历史记录，查询不限定地区，不传照片。服务商也能看到请求的 IP 地址，并说明会匿名汇总 IP 与坐标以改进定位。</p>
+        <p><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy">BigDataCloud 隐私政策</a> · <a href="https://www.bigdatacloud.com/contact">联系 BigDataCloud</a></p>
       </section>
       <section>
-        <h2>二、账号与识别次数</h2>
-        <p>通过 Apple 登录后，本机钥匙串保存账号标识、你选择共享的邮箱和识别会话凭证。网关验证 Apple 登录凭证和订阅交易。</p>
-        <p>为在设备间同步次数并防止重复领取，网关保存去标识化的账号、订阅归属和用量记录，并通过请求编号的摘要合并旧版用量。</p>
+        <h2>三、相机、照片与位置权限</h2>
+        <p><strong>相机。</strong> 打开相机拍摄时需要相机权限。拒绝后仍可通过系统照片选择器导入一张或多张照片，无需开放整个图库。</p>
+        <p><strong>照片。</strong> 导入时，应用读取所选文件，已有访问权限时还可读取所选照片的时间和地点。若来源只提供解码后的图像，应用会保存完整画面，但不一定能保留原有文件信息。</p>
+        <p>相机拍摄后，开始识别、加入待归类或手动归类时，应用会尝试将原片存到系统相册。保存原图或小票也可能请求添加照片权限。拒绝后不能写入相册，不影响已保存在应用内的内容。</p>
+        <p><strong>位置。</strong> 打开相机时可能请求使用期间定位，用于补充拍摄地点和展示观云足迹。拒绝不影响拍摄、识别或收藏。<strong>关闭定位不会移除照片已有的 GPS 信息。</strong> 如不希望使用这些地点，请在导入前移除位置信息。</p>
       </section>
       <section>
-        <h2>三、相机、照片与位置</h2>
-        <p>相机用于拍摄天空。你可以导入选中的一张或多张照片，也可以将照片和小票保存到系统相册。原图可能带有拍摄时间和地点，Cloudiary 会读取这些信息。</p>
-        <p>照片没有地点时，经你授权可使用当前位置。关闭定位不影响拍摄、识别或收藏，也不会移除照片已有的地点信息。</p>
-        <p>Cloudiary 优先通过 Apple 地图查询地名和足迹城市。若无法取得结果，可能把四舍五入到小数点后两位的经纬度和语言选项发送给 <strong>BigDataCloud</strong> 查询大致地点。</p>
+        <h2>四、本机、同步与小组件</h2>
+        <p>照片、收藏、观测记录和草稿默认保存在应用私有目录，按登录账号区分。可获得原文件时，应用保留完整原图，可能含拍摄时间和精确位置。应用还保存分类、来源、赏析和地点缓存，用于查看、整理、导出和展示足迹。</p>
+        <p>开启「设置 → iCloud 同步」后，已归类的照片和记录可自动或手动同步到你的 iCloud 私人数据库，包括原图、时间、分类、地点和赏析等。<strong>待归类照片需另行开启同步。</strong> 关闭同步会停止后续同步，已有云端副本仍保留。</p>
+        <p>为准备主屏幕或锁定屏幕小组件，应用可在本机共享容器内向小组件提供最多 24 张已归类照片的预览、收藏状态和语言等偏好。小组件内容可能在锁屏时可见，移除小组件或更新照片后，系统显示可能延迟刷新。</p>
       </section>
       <section>
-        <h2>四、本机存储、iCloud 与小组件</h2>
-        <p>收藏、草稿和照片默认保存在本机 App 私有目录。开启「设置 → iCloud 同步」后，已归类的照片和记录会加密同步到你的 iCloud 私人数据库，开发者无法查看其中的内容。待归类照片仅在你另行开启「同步待归类照片」后同步。</p>
-        <p>为展示主屏幕和锁定屏幕小组件，Cloudiary 通过本机 App Group 与小组件共享必要的照片缩略图和语言设置。</p>
+        <h2>五、保存期限和删除条件</h2>
+        <p><strong>照片与记录。</strong> 本机内容通常保留到你删除记录、退出登录或删除账号。多条记录共用同一原图时，仍被引用的文件会保留。单条删除不一定清除地点缓存。系统相册中另存的副本需在相册中管理。</p>
+        <p><strong>同步删除。</strong> 删除可同步到其他设备。离线或尚未同步时，本机会保留待删除编号及账号和私人库的关联信息，退出或删除账号后也可能保留。原账号重新连接原 iCloud 私人库并成功同步删除后，编号才会从队列移除。云端保留不含照片的删除标记，防止记录再次出现。</p>
+        <p><strong>识别结果。</strong> 网关处理上传时可能产生临时文件，识别账本不存照片。用于重试的图片摘要、分类、匹配程度、模型版本和赏析缓存<strong>在成功后 24 小时失效</strong>，后续处理请求时清理。该时限不适用于用量、日志或第三方服务商的记录。</p>
+        <p><strong>账号和计次。</strong> 本机钥匙串保存账号标识、共享的邮箱和会话凭证。网关识别会话最长有效 30 天，可提前撤销。为跨设备核对次数和防止重复领取，网关使用去标识化的账号、请求编号摘要及订阅归属信息，并可合并旧版用量。</p>
+        <p>付费周期结束超过 30 天后，相关计次请求记录可在后续处理时清理。终身免费用量和订阅归属记录用于防止重复领取或绑定，未设置固定到期日。删除账号不会重置这些记录。</p>
+        <p><strong>诊断与反馈。</strong> 排查故障时，日志可能包含请求编号、数据大小、模型、分类、耗时和错误信息。日志保存时间取决于运行平台的设置。反馈邮件会在处理问题和跟进期间使用。如需了解相关记录或请求删除，请联系我们。</p>
       </section>
       <section>
-        <h2>五、删除数据与管理权限</h2>
-        <p>你可以从收藏中删除单条记录。开启 iCloud 同步后，删除操作会同步到其他设备，iCloud 会保留不含照片的删除标记。</p>
-        <p>在「设置 → 我的账号」退出登录或删除账号，都会保留系统相册和个人 iCloud 中的副本。删除账号会清除本机 App 内的数据、注销各设备的识别会话并清除网关结果缓存。为防止重复领取，网关仍保留去标识化的用量和订阅归属记录。</p>
-        <p><strong>删除账号不会取消 App Store 订阅。</strong> 你可以随时在 iOS 设置中管理相机、照片和定位权限，或撤销「通过 Apple 登录」授权。</p>
+        <h2>六、退出登录和删除账号</h2>
+        <p>在「设置 → 我的账号」中，退出登录和删除账号都会清理本机 App 内的收藏、照片、草稿、地点缓存及小组件预览。<strong>未同步且没有其他副本的内容可能无法找回。</strong> 退出会尝试撤销当前识别会话，钥匙串可能保留邮箱缓存。</p>
+        <p><strong>删除账号无法撤销。</strong> 成功后还会清除本机邮箱和会员缓存、撤销各设备的识别会话，并清除网关结果缓存。两种操作都不会自动删除系统相册或个人 iCloud 副本，也不会取消 App Store 订阅。请在 Apple 账户中单独管理订阅及登录授权。</p>
+      </section>
+      <section>
+        <h2>七、安全与处理地点</h2>
+        <p>应用通过加密连接访问识别网关，使用系统钥匙串保存凭证，并按账号隔离本机资料。请保护设备和账号安全，分享原图前检查文件信息。</p>
+        <p>当前识别网关使用北京区域的云服务，模型服务通过北京地域接入。接入地点与实际处理地点可能不同。第三方处理地点及保存条件随服务、地区和配置而异。模型服务可能依法保存调用数据。BigDataCloud 的政策列明数据存于澳大利亚和美国，其供应商也可能在其他地区处理数据，因而可能涉及跨境传输。</p>
+      </section>
+      <section>
+        <h2>八、你的选择和权利</h2>
+        <p>你可在收藏中查阅记录、保存原图、纠正分类或删除内容，在「设置 → 应用权限」查看权限并前往系统设置调整。你可以停止使用 AI、关闭同步或撤回权限。撤回会影响后续处理，已保存的副本需另行管理。</p>
+        <p>如需查阅、复制、更正、补充或删除个人信息，撤回同意，或提出投诉，请通过下方邮箱说明请求。为保护你的资料，处理前可能需要核实身份。请勿发送密码、验证码或无关照片。</p>
+        <p>「设置 → 意见反馈」会预填设备型号、系统和应用版本、地区、时区、语言、同步状态、登录状态、会员方案和用量。你可以先编辑，发送后我们才会收到邮件地址和邮件内容。</p>
+      </section>
+      <section>
+        <h2>九、未成年人</h2>
+        <p>未成年人请与监护人一起阅读本政策。不满 14 周岁的用户，请在提供个人信息前先取得父母或其他监护人同意。监护人如需查询或删除孩子的信息，请通过下方邮箱联系我们。</p>
+      </section>
+      <section>
+        <h2>十、政策更新和联系</h2>
+        <p>应用内和支持网站会列出最新政策和更新日期。处理目的、数据范围或接收方发生重要变化时，我们会按适用法律要求告知，并在需要时另行征求同意。隐私问题或权利申请请联系 Cloudiary。</p>
+        <p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
       </section>
     </article>
     <footer>
       <div>
         <a href="./index.html#zh">支持首页</a>
-        <a href="./terms.html#zh">用户协议</a>
+        <a href="./terms.html#zh">使用条款</a>
         <a href="#zh">回到顶部</a>
       </div>
       联系支持 · <a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a>
@@ -227,38 +262,73 @@
       </div>
       <section>
         <h2>Introduction</h2>
-        <p>This policy explains how Cloudiary handles your photos, location and account information, and how you can manage them.</p>
+        <p>A sky photo may reveal when and where it was taken and who was there. This policy explains how Cloudiary handles that information, which actions send data off your device and how to control or delete it. For privacy questions, contact Cloudiary.</p>
+        <p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
       </section>
       <section id="en-ai">
         <h2>1. AI identification and photo sharing</h2>
-        <p><strong>Who receives the photo?</strong> When you start or retry identification, Cloudiary sends a resized copy of the one photo you selected over an encrypted connection to its recognition gateway. The gateway forwards it to <strong>Alibaba Cloud’s Qwen</strong> to identify clouds and atmospheric optical phenomena and write a short reflection on the photo.</p>
-        <p><strong>AI identification is optional.</strong> Taking or importing photos, adding them to Unsorted or classifying them manually does not send them to the recognition service. You control iCloud sync separately.</p>
-        <p><strong>What does the image include?</strong> The JPEG is at most 1,600 pixels on its longer side. It may show more than the preview, including recognizable faces, addresses or text. The request does not include a separate field for precise coordinates.</p>
-        <p><strong>What else is sent?</strong> The gateway receives a session token, request ID, classification catalog version, app language and, where applicable, a signed subscription transaction. The model receives the photo and instructions including the language to use. It does not receive your account or purchase credentials.</p>
-        <p><strong>What happens on retry?</strong> Retrying uploads the photo again. The gateway may return a cached result. It may send the same photo to Qwen again to retry or double-check the classification.</p>
-        <p><strong>How long is data kept?</strong> The gateway may use temporary files during processing. It does not store the photo in identification records. To support retries, it caches an image digest, the classification and the reflection. <strong>The cache expires after 24 hours</strong> and is cleared as later requests are processed. Usage records and diagnostic logs are kept separately. Alibaba Cloud’s retention depends on the applicable service terms and configuration.</p>
+        <p><strong>AI identification is optional.</strong> Taking or importing photos, adding them to Unsorted or classifying them manually does not send photos to the identification service. You control iCloud sync separately. Signing in or accepting the terms does not replace any separate permission required to share personal information.</p>
+        <p><strong>When you start or retry identification</strong>, the app sends a resized copy of the one selected photo to Cloudiary’s gateway over an encrypted connection. The gateway uses a third-party AI identification service to identify clouds and atmospheric optical phenomena and write a short reflection. <strong><a href="#en-providers">Section 2</a> lists recipients, data sent and contact details.</strong></p>
+        <p><strong>Check the entire photo first.</strong> The upload is a newly rendered, full-frame JPEG measuring at most 1,600 pixels on its longer side. The original file and separate precise coordinates are not attached. Faces, addresses or text outside the preview may still be visible.</p>
+        <p>Retrying uploads the photo again. The gateway may return a cached result or send the same photo to the service again to retry or double-check the classification. Section 5 explains what is cached and how other records are kept.</p>
+      </section>
+      <section id="en-providers">
+        <h2>2. Cloudiary’s gateway and third-party services</h2>
+        <p><strong>Cloudiary’s identification gateway</strong> is managed by us. It verifies Apple credentials at sign-in. For identification, it receives the photo copy, session token, request ID, catalog version, app language and any applicable signed transaction. It checks the account, subscription and allowance, forwards the request and returns the result. The gateway runs on Alibaba Cloud infrastructure.</p>
+        <p><strong>Third-party AI identification service · Alibaba Cloud/Qwen (Model Studio).</strong> When you start or retry identification and a model call is needed, the gateway sends the single JPEG, instructions, language preference and any relevant candidate classifications for identification, review and a short reflection. The model request excludes your account and purchase credentials.</p>
+        <p><a href="https://help.aliyun.com/zh/model-studio/privacy-notice">Model Studio privacy notice (Chinese)</a> · <a href="https://www.aliyun.com/contact">Contact Alibaba Cloud (Chinese)</a></p>
+        <p><strong>Sign in with Apple and the App Store.</strong> Apple supplies an account identifier, credentials and any email address you choose to share. Apple processes payments. For purchases, renewals and restores, the app and gateway use an account token, signed transactions and subscription status to verify benefits.</p>
+        <p><strong>Apple iCloud and Maps.</strong> When sync is enabled, your private iCloud database stores encrypted copies of the photos and records included in sync. Apple Maps may process the map area, coordinates or place names to display maps and look up locations and cities for your visits.</p>
+        <p><a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a> · <a href="https://www.apple.com/legal/privacy/contact/">Contact Apple about privacy</a></p>
+        <p><strong>Fallback place lookup · BigDataCloud Pty Ltd.</strong> If Apple Maps cannot supply a place name, the app may send latitude and longitude rounded to two decimal places and a language preference for an approximate lookup. Coordinates may come from imports or older records. This can happen in any region. No photo is sent. The provider also sees the requesting IP address and says it aggregates IP and coordinate pairs anonymously to improve geolocation.</p>
+        <p><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy">BigDataCloud privacy policy</a> · <a href="https://www.bigdatacloud.com/contact">Contact BigDataCloud</a></p>
       </section>
       <section>
-        <h2>2. Account and usage data</h2>
-        <p>After you sign in with Apple, the device Keychain stores your user ID, any email you share and your recognition session token. The gateway verifies Apple sign-in credentials and subscription transactions.</p>
-        <p>To sync allowances across devices and prevent duplicate claims, the gateway keeps pseudonymous account, subscription ownership and usage records. It merges older usage records using hashed request IDs.</p>
+        <h2>3. Camera, photos and location permissions</h2>
+        <p><strong>Camera.</strong> Taking a photo requires camera access. If you decline, you can still import one or more photos with the system picker without granting access to your entire library.</p>
+        <p><strong>Photos.</strong> The app reads the files you choose and, where access allows, their capture times and locations. If the source provides only a decoded image, the app saves the full frame but may not retain the original file information.</p>
+        <p>After capture, the app tries to save the camera photo to Photos when you start identification, add it to Unsorted or classify it manually. Saving originals or receipt cards may also require permission to add photos. Declining prevents writes to Photos but leaves existing in-app content intact.</p>
+        <p><strong>Location.</strong> Opening the camera may request location access while using the app to fill in a missing capture location and show your visits. Declining does not prevent capture, identification or collection. <strong>Turning location off does not remove embedded GPS data.</strong> Remove location information before import if you do not want it used.</p>
       </section>
       <section>
-        <h2>3. Camera, photos and location</h2>
-        <p>Use the camera to photograph the sky, import one or more selected photos or save photos and receipts to Photos. Cloudiary reads capture dates and locations when available in the original files.</p>
-        <p>If the photo has no location, Cloudiary can use your current location with permission. Turning off Location Services does not affect capture, identification or collection, or remove location data already in a photo.</p>
-        <p>Cloudiary first uses Apple Maps to look up place names and cities for your map. If a lookup fails, it may send latitude and longitude rounded to two decimal places and a language preference to <strong>BigDataCloud</strong> for an approximate place name.</p>
+        <h2>4. Device storage, sync and widgets</h2>
+        <p>Photos, collections, observations and drafts are kept in private app storage on your device, separated by account. When available, original files are kept intact and may include capture time and precise location. The app also stores classifications, sources, reflections and cached places to organize, display and export records and map your visits.</p>
+        <p>Enable Settings → iCloud Sync to sync classified photos and records automatically or manually to your private iCloud database. This can include original files, times, classifications, places and reflections. <strong>Unsorted photos require a separate opt-in.</strong> Turning sync off stops future sync and leaves existing cloud copies in place.</p>
+        <p>To prepare Home Screen and Lock Screen widgets, the app can share previews of up to 24 classified photos, collection status and preferences such as language through an on-device shared container. Widgets may be visible on a locked screen. The system may take time to refresh after changes.</p>
       </section>
       <section>
-        <h2>4. Local storage, iCloud and widgets</h2>
-        <p>Collections, drafts and photos are stored in the app’s private container on your device by default. When you enable iCloud Sync in Settings, classified photos and records sync to your encrypted private iCloud database, which the developer cannot view. Unsorted photos sync only if you also enable Sync Unsorted Photos.</p>
-        <p>Cloudiary shares the necessary photo thumbnails and language settings with Home Screen and Lock Screen widgets through an App Group on your device.</p>
+        <h2>5. Retention and deletion</h2>
+        <p><strong>Photos and records.</strong> Local content generally remains until you delete a record, sign out or delete your account. A shared original stays while another record uses it. Deleting a record may leave cached places. Manage separate copies in Photos directly.</p>
+        <p><strong>Synced deletions.</strong> Deletions can propagate to other devices. While offline or awaiting sync, the device keeps pending deletion IDs and account and private database associations. These can survive sign-out or account deletion. IDs leave the queue after the original account successfully syncs the deletion to the original iCloud database. A cloud deletion marker without the photo helps prevent the record from reappearing.</p>
+        <p><strong>Identification results.</strong> Upload processing may create temporary files. The gateway’s usage ledger does not store photos. For retries, the image digest, classification, match level, model version and reflection are cached. <strong>This cache expires 24 hours after success</strong> and is cleared during later requests. That period does not apply to usage, logs or third-party records.</p>
+        <p><strong>Accounts and allowances.</strong> The device Keychain holds your account ID, shared email and session credentials. Gateway sessions last up to 30 days and can be revoked earlier. To reconcile usage across devices and prevent duplicate claims, the gateway uses pseudonymous account IDs, hashed request IDs and subscription ownership records. It may merge usage from earlier versions.</p>
+        <p>Paid usage request records become eligible for cleanup during later processing more than 30 days after the period ends. Lifetime free usage and subscription ownership records prevent duplicate claims or linking and have no fixed expiry. Deleting an account does not reset them.</p>
+        <p><strong>Diagnostics and feedback.</strong> Troubleshooting logs may include request IDs, data size, model, classification, timing and errors. Log retention depends on the hosting platform’s settings. Feedback emails are used to handle and follow up on your request. Contact us for details or to request deletion.</p>
       </section>
       <section>
-        <h2>5. Deleting data and managing permissions</h2>
-        <p>You can delete individual observations from your collection. With iCloud Sync on, deletions sync across devices. iCloud retains a deletion marker without the photo.</p>
-        <p>Signing out or deleting your account in Settings → My Account leaves copies in Photos and your personal iCloud. Account deletion clears local app data, revokes recognition sessions across devices and clears the gateway’s cached results. The gateway retains pseudonymous usage and subscription ownership records to prevent duplicate claims.</p>
-        <p><strong>Deleting your account does not cancel App Store subscriptions.</strong> You can manage Camera, Photos and Location permissions or revoke Sign in with Apple access in iOS Settings at any time.</p>
+        <h2>6. Signing out and deleting your account</h2>
+        <p>In Settings → My Account, both signing out and deleting the account clear this device’s in-app collections, photos, drafts, cached places and widget previews. <strong>Unsynced content without another copy may be lost.</strong> Signing out attempts to revoke the current identification session. The Keychain may retain a cached email.</p>
+        <p><strong>Account deletion is irreversible.</strong> On success, it also clears local email and membership caches, revokes identification sessions across devices and clears cached gateway results. Neither action automatically deletes copies in Photos or personal iCloud or cancels App Store subscriptions. Manage subscriptions and Sign in with Apple access separately in your Apple Account.</p>
+      </section>
+      <section>
+        <h2>7. Security and processing locations</h2>
+        <p>The app connects to the gateway over an encrypted connection, stores credentials in the system Keychain and separates local data by account. Protect your device and account, and review file metadata before sharing originals.</p>
+        <p>The gateway and model access point use the Beijing region. Processing may occur in other locations. Third-party processing locations and retention depend on the service, region and configuration. The model provider may keep request data as required by law. BigDataCloud’s policy lists storage in Australia and the United States. Its suppliers may process data elsewhere, so international transfers are possible.</p>
+      </section>
+      <section>
+        <h2>8. Your choices and rights</h2>
+        <p>In your collection, you can review records, save originals, correct classifications or delete content. Visit Settings → Permissions to review permissions and change them in system settings. You can stop using AI, disable sync or withdraw permissions. These choices affect future processing. Manage existing copies separately.</p>
+        <p>To access, copy, correct, complete or delete personal information, withdraw consent or make a complaint, email us with your request. We may need to verify your identity to protect your information. Please do not send passwords, verification codes or unrelated photos.</p>
+        <p>Settings → Feedback prefills the device model, system and app versions, region, time zone, language, sync and sign-in status, plan and usage. You can edit the draft. We receive your email address and message only if you send it.</p>
+      </section>
+      <section>
+        <h2>9. Minors</h2>
+        <p>Minors should review this policy with a parent or guardian. If you are under 14, obtain your parent’s or guardian’s consent before providing personal information. Guardians can contact us below to ask about or request deletion of a child’s information.</p>
+      </section>
+      <section>
+        <h2>10. Changes and contact</h2>
+        <p>The app and support site show the current policy and revision date. If purposes, data categories or recipients change materially, we will give notice and seek any additional consent required by applicable law. Contact Cloudiary with privacy questions or requests.</p>
+        <p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
       </section>
     </article>
     <footer>
