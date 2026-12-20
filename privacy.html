@@ -163,7 +163,7 @@
     </header>
     <article aria-labelledby="zh-title">
       <div class="title">
-        <time datetime="2026-12-18">更新于 2026 年 12 月 18 日</time>
+        <time datetime="2026-12-20">更新于 2026 年 12 月 20 日</time>
         <h1 id="zh-title">隐私政策</h1>
       </div>
       <section>
@@ -176,12 +176,12 @@
         <p><strong>是否识别由你决定。</strong> 仅拍摄、导入、加入待归类或手动归类，不会向识别服务发送照片。iCloud 同步另行设置。登录或接受使用条款不代替分享个人信息所需的单独许可。</p>
         <p><strong>主动识别或重试时</strong>，应用将所选单张照片的缩小副本加密发送到 Cloudiary 网关，由网关交给第三方 AI 识别服务，识别云类和大气光学现象并生成照片赏析。<strong>接收方、传输内容和联系方式见<a href="#zh-providers">第二节的第三方服务清单</a>。</strong></p>
         <p><strong>先检查整张照片。</strong> 上传的是按完整画幅重新生成的 JPEG，最长边不超过 1600 像素，不附原文件或单独的精确定位坐标。画面可能超出预览范围，仍可看清人脸、门牌或文字。</p>
-        <p>重试会再次上传这张照片。网关可从缓存返回结果，也可能为重试或复核再次把同一张照片交给识别服务。结果缓存与其他记录的保存条件见第五节。</p>
+        <p>重试会再次上传这张照片。网关可从缓存返回结果，也可能在需要重试时再次把同一张照片交给识别服务。结果缓存与其他记录的保存条件见第五节。</p>
       </section>
       <section id="zh-providers">
         <h2>二、Cloudiary 网关与第三方服务清单</h2>
         <p><strong>Cloudiary 识别网关</strong>由我们管理。登录时，网关验证 Apple 身份凭证。识别时，它接收照片副本、会话凭证、请求编号、分类目录版本、应用语言和适用的签名交易，核对账号、订阅与次数，转发识别请求并返回结果。网关使用阿里云的云计算基础设施。</p>
-        <p><strong>第三方 AI 识别服务 · 阿里云通义千问（百炼）。</strong> 你发起识别或重试且需要调用模型时，网关将上述单张 JPEG、识别指令、语言要求和必要的候选分类发给该服务，用于识别、复核及生成赏析。模型请求不包含你的账号或交易凭证。</p>
+        <p><strong>第三方 AI 识别服务 · 阿里云通义千问（百炼）。</strong> 你发起识别或重试且需要调用模型时，网关将上述单张 JPEG、识别指令和语言要求发给该服务，用于识别及生成赏析。模型请求不包含你的账号或交易凭证。</p>
         <p><a href="https://help.aliyun.com/zh/model-studio/privacy-notice">阿里云百炼隐私说明</a> · <a href="https://www.aliyun.com/contact">联系阿里云</a></p>
         <p><strong>通过 Apple 登录与 App Store。</strong> 登录时，Apple 提供账号标识、身份凭证及你选择共享的邮箱。购买、续费或恢复时，Apple 处理付款，应用和网关使用账号关联标识、签名交易及订阅状态确认权益。</p>
         <p><strong>Apple iCloud 与地图。</strong> 启用同步后，你的 iCloud 私人数据库加密保存你选择同步的照片和记录。显示地图、查询地名或足迹城市时，Apple 地图可能处理地图区域、坐标或地点文字。</p>
@@ -257,7 +257,7 @@
     </header>
     <article aria-labelledby="en-title">
       <div class="title">
-        <time datetime="2026-12-18">Updated December 18, 2026</time>
+        <time datetime="2026-12-20">Updated December 20, 2026</time>
         <h1 id="en-title">Privacy Policy</h1>
       </div>
       <section>
@@ -270,12 +270,12 @@
         <p><strong>AI identification is optional.</strong> Taking or importing photos, adding them to Unsorted or classifying them manually does not send photos to the identification service. You control iCloud sync separately. Signing in or accepting the terms does not replace any separate permission required to share personal information.</p>
         <p><strong>When you start or retry identification</strong>, the app sends a resized copy of the one selected photo to Cloudiary’s gateway over an encrypted connection. The gateway uses a third-party AI identification service to identify clouds and atmospheric optical phenomena and write a short reflection. <strong><a href="#en-providers">Section 2</a> lists recipients, data sent and contact details.</strong></p>
         <p><strong>Check the entire photo first.</strong> The upload is a newly rendered, full-frame JPEG measuring at most 1,600 pixels on its longer side. The original file and separate precise coordinates are not attached. Faces, addresses or text outside the preview may still be visible.</p>
-        <p>Retrying uploads the photo again. The gateway may return a cached result or send the same photo to the service again to retry or double-check the classification. Section 5 explains what is cached and how other records are kept.</p>
+        <p>Retrying uploads the photo again. The gateway may return a cached result or send the same photo to the service again on a retry. Section 5 explains what is cached and how other records are kept.</p>
       </section>
       <section id="en-providers">
         <h2>2. Cloudiary’s gateway and third-party services</h2>
         <p><strong>Cloudiary’s identification gateway</strong> is managed by us. It verifies Apple credentials at sign-in. For identification, it receives the photo copy, session token, request ID, catalog version, app language and any applicable signed transaction. It checks the account, subscription and allowance, forwards the request and returns the result. The gateway runs on Alibaba Cloud infrastructure.</p>
-        <p><strong>Third-party AI identification service · Alibaba Cloud/Qwen (Model Studio).</strong> When you start or retry identification and a model call is needed, the gateway sends the single JPEG, instructions, language preference and any relevant candidate classifications for identification, review and a short reflection. The model request excludes your account and purchase credentials.</p>
+        <p><strong>Third-party AI identification service · Alibaba Cloud/Qwen (Model Studio).</strong> When you start or retry identification and a model call is needed, the gateway sends the single JPEG, instructions and language preference for identification and a short reflection. The model request excludes your account and purchase credentials.</p>
         <p><a href="https://help.aliyun.com/zh/model-studio/privacy-notice">Model Studio privacy notice (Chinese)</a> · <a href="https://www.aliyun.com/contact">Contact Alibaba Cloud (Chinese)</a></p>
         <p><strong>Sign in with Apple and the App Store.</strong> Apple supplies an account identifier, credentials and any email address you choose to share. Apple processes payments. For purchases, renewals and restores, the app and gateway use an account token, signed transactions and subscription status to verify benefits.</p>
         <p><strong>Apple iCloud and Maps.</strong> When sync is enabled, your private iCloud database stores encrypted copies of the photos and records included in sync. Apple Maps may process the map area, coordinates or place names to display maps and look up locations and cities for your visits.</p>
