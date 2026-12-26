@@ -1,10 +1,6 @@
-<!doctype html>
-<html lang="zh-Hans">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>使用条款 · Terms of Use — 云图鉴 Cloudiary</title>
-  <style>
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用条款 · Terms of Use · 云图鉴 Cloudiary</title><style>
+
     :root {
       color-scheme: light dark;
       --canvas: #f8f8f8;
@@ -37,11 +33,6 @@
       font: 1.0625rem/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", system-ui, sans-serif;
       overflow-wrap: anywhere;
       -webkit-text-size-adjust: 100%;
-    }
-    /* Both editions remain readable in browsers without relational selectors. */
-    @supports selector(:has(:target)) {
-      body:not(:has(#en:target, #en :target)) #en,
-      body:has(#en:target, #en :target) #zh { display: none; }
     }
     a {
       color: var(--link);
@@ -150,222 +141,419 @@
       h2 { break-after: avoid; }
       .credit { break-inside: avoid; }
     }
-  </style>
-</head>
-<body>
-  <div id="zh" lang="zh-Hans">
-    <header>
-      <nav aria-label="网站导航">
-        <a class="brand" href="./index.html#zh">Cloudiary</a>
-        <a href="./index.html#zh">支持首页</a>
-        <a class="language" lang="en" hreflang="en" href="#en">English</a>
-      </nav>
-    </header>
-    <article aria-labelledby="zh-title">
-      <div class="title">
-        <time datetime="2026-12-21">更新于 2026 年 12 月 21 日</time>
-        <h1 id="zh-title">使用条款</h1>
-      </div>
-      <section>
-        <h2>重要提示</h2>
-        <p>欢迎使用云图鉴 Cloudiary。请留意照片会发给谁、订阅如何续费，以及退出前需要备份哪些内容。有关个人信息的处理和你的选择，请阅读<a href="./privacy.html#zh">《隐私政策》</a>。</p>
-        <p><strong>AI 识别由你选择。</strong> 主动识别或重试时，所选单张照片的缩小副本会经 Cloudiary 网关发给第三方 AI 识别服务，用于识别云类和大气光学现象、生成赏析。手动归类不向识别服务传图。接收方及处理方式见<a href="./privacy.html#zh-ai">《隐私政策》</a>第一、二节。</p>
-        <p><strong>订阅会自动续费。</strong> 退出登录或删除账号不会取消订阅。<strong>退出前请先备份</strong>，本机尚未同步的内容可能无法找回。</p>
-      </section>
-      <section>
-        <h2>一、适用范围与账号</h2>
-        <p>本条款适用于 Cloudiary 的拍摄、导入、识别、收藏、科普、小票、小组件、同步和会员服务。你可以跳过登录，浏览本机可用的收藏与科普。拍摄、识别、会员和同步等功能需要通过 Apple 登录。识别和同步需要联网。</p>
-        <p>请妥善保管 Apple 账户和设备。你可在「设置 → 我的账号」退出登录或删除账号。两者都会清理本机 App 内的照片、记录和草稿。退出后可以重新登录。<strong>删除账号无法撤销</strong>，还会撤销各设备的识别会话。数据保留范围见<a href="./privacy.html#zh">《隐私政策》</a>。</p>
-      </section>
-      <section>
-        <h2>二、你的照片与记录</h2>
-        <p>你对照片和记录享有的权利仍归你或原权利人。为完成你选择的操作，你允许 Cloudiary 在必要范围内保存、复制、调整尺寸和展示相关内容，并在你使用同步或识别时传给相应服务处理。该许可仅限于提供这些功能，不转让所有权，也不授予公开发布或广告使用的权利。</p>
-        <p>请只处理有权使用的内容。画面或原图信息涉及他人时，请先取得必要许可，分享前检查人物、文字与地点信息。登录或同意本条款不替代向第三方 AI 分享个人信息所需的单独许可。</p>
-      </section>
-      <section>
-        <h2>三、识别结果与纠错</h2>
-        <p>云层重叠、光线和构图都会影响判断。分类和赏析可能不准确，你可以在结果页纠错，也可以手动归类。识别和科普内容仅供记录与学习，<strong>请勿用于专业气象预报、天气预警或安全决策</strong>。</p>
-      </section>
-      <section>
-        <h2>四、识别次数与会员</h2>
-        <p>收藏、科普、小组件和全部小票样式向所有用户开放。同一 Cloudiary 账号在不同设备间共享次数。当前免费额度为终身 5 次，月卡每月 60 次，年卡每月 150 次。年卡按年付费、按月刷新次数。每月额度不结转，同周期升级不重置已用次数。购买前请核对会员页的额度和 App Store 确认页的价格与周期。</p>
-        <p><strong>以网关成功完成识别为计次依据。</strong> 处理期间可能暂占一次额度，未识别或处理失败不计次，一张照片识别出多类仍只计一次。客户端超时或断网时，网关可能已成功并计次。请优先在原页面重试，同账号、同请求、同一照片可在成功后 24 小时内复用缓存结果，不重复计次。重新发起的新请求成功后另计。</p>
-      </section>
-      <section>
-        <h2>五、购买、续费与退款</h2>
-        <p>App Store 处理付款。交易和账号归属验证通过、额度同步后，会员权益才会显示。待批准、网络异常或切换方案可能延迟生效。若已扣款但权益未到账，请用原 Cloudiary 账号和购买时的 Apple 账户，在「设置 → 恢复购买」重试。仍有问题请联系我们，避免重复购买。</p>
-        <p>订阅到期前可在 Apple 账户的「订阅」中取消自动续费。取消后通常可用至已付费周期结束。取消续费不会自动退款。你可以向 Apple 申请退款，结果按 Apple 的处理和适用法律确定。退款、撤销或到期可能改变权益。</p>
-        <p><a href="https://support.apple.com/zh-cn/118428">管理订阅</a> · <a href="https://support.apple.com/zh-cn/118223">申请退款</a></p>
-      </section>
-      <section>
-        <h2>六、同步和备份</h2>
-        <p><strong>同步也会传播删除操作。</strong> 关闭同步不会删除云端副本。待归类照片需另行开启同步。更换设备、退出、卸载或删除账号前，请确认同步已完成，并将重要照片另存。设备故障、空间不足、同步冲突或本机清理都可能造成数据丢失。</p>
-      </section>
-      <section>
-        <h2>七、使用规范与知识产权</h2>
-        <p>请勿上传违法或侵权内容、滥用识别服务处理无关内容、冒用账号、绕过计次或干扰服务安全。Cloudiary 的品牌标识、界面设计和原创代码归开发者所有。第三方材料的权利归相应权利人，使用时须遵守其许可。</p>
-      </section>
-      <section>
-        <h2>八、服务变化与责任</h2>
-        <p>维护、网络故障、系统或第三方服务变更可能影响部分功能。服务中断或权益异常时，请联系支持并提供必要的排查信息。各方依适用法律承担相应责任。<strong>本条款不限制你依法享有的消费者权利，也不免除依法不能免除的责任。</strong></p>
-      </section>
-      <section>
-        <h2>九、未成年人和争议处理</h2>
-        <p>未成年人请与监护人一起阅读本条款和<a href="./privacy.html#zh">《隐私政策》</a>，在监护人指导下使用，并在法律要求时先取得监护人同意，尤其是上传照片和购买订阅前。</p>
-        <p>本条款及争议处理遵循适用于你的法律，包括当地强制性的消费者保护规定。遇到争议，可以先联系我们协商，也可以依法投诉、申请调解或向有管辖权的法院起诉。</p>
-      </section>
-      <section>
-        <h2>十、更新与联系</h2>
-        <p>最新条款和更新日期见应用内及支持网站。涉及重要权益的变更，将按适用法律要求告知。对条款、会员或服务有疑问，请联系 Cloudiary。</p>
-        <p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
-      </section>
-      <section>
-        <h2>十一、第三方授权</h2>
-        <p>Cloudiary Round 字体基于 ChillRoundF（© 2023 ChillType）调整字形度量，采用 <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>。</p>
-        <p>Cloudiary 内嵌 Concise Pixel 10 像素字体（© 2026 <a href="https://github.com/yzdnn">yzdnn</a>，融合 BoutiqueBitmap9x9、M+ BITMAP FONTS 与 BestTen-DOT 等开源点阵字体），采用 <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>。</p>
-        <p>应用内界面图标采用 <a href="https://github.com/dqev/reicon#credits">Reicon</a>（© 2025 REICON），遵循 <a href="https://opensource.org/license/mit">MIT License</a>。</p>
-        <p>云类示例照片来自 Wikimedia Commons 及 Flickr，包括公有领域、CC0 以及下方需署名的知识共享（CC BY / CC BY-SA）作品。照片按展示需要缩放和压缩。</p>
-        <p class="credit">22 度晕 · Sanskritidubey<br><a href="https://commons.wikimedia.org/wiki/File:Sun_halo_with_flower_silhouette.jpg">Sun halo with flower silhouette</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">弧状云 · Thomas Bresson from Belfort, France<br><a href="https://commons.wikimedia.org/wiki/File:Arcus_cloud_(14639664417).jpg">Arcus cloud (14639664417)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">糙面云 · Azmanova Natalia<br><a href="https://commons.wikimedia.org/wiki/File:Undulatus_asperitas_Bustubaevo_village_Bashkortostan_Russia.jpg">Undulatus asperitas Bustubaevo village Bashkortostan Russia</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">山帽云 · simonsimages<br><a href="https://commons.wikimedia.org/wiki/File:Banner_Cloud_formation_on_the_Matterhorn.jpg">Banner Cloud formation on the Matterhorn</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">穿洞云 · ozz13x<br><a href="https://commons.wikimedia.org/wiki/File:Fallstreak_hole.jpg">Fallstreak hole</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">卷积云 · Winniepix<br><a href="https://commons.wikimedia.org/wiki/File:A_mackerel_sky_at_Capbreton,_France_(52427725125).jpg">A mackerel sky at Capbreton, France (52427725125)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">卷层云 · Cristian Martín<br><a href="https://commons.wikimedia.org/wiki/File:2015_04_09_23_23_20_2_Jpg_(112274519).jpeg">2015 04 09 23 23 20 2 Jpg (112274519)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">华 · Krzysiu<br><a href="https://commons.wikimedia.org/wiki/File:Moon_halo_22_in_Poland.jpg">Moon halo 22 in Poland</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">消散尾迹云 · i eated a cookie<br><a href="https://www.flickr.com/photos/41057838@N00/3758966781">https://www.flickr.com/photos/41057838@N00/3758966781</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">复云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulus-altocumulus_undulatus_duplicatus_1.jpg">Stratocumulus-altocumulus undulatus duplicatus 1</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">纤维状云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_fibratus_(28112021).jpg">Cirrus fibratus (28112021)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">絮状云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_001.jpg">Altocumulus floccus 001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">宝光 · Mike McBey<br><a href="https://commons.wikimedia.org/wiki/File:Double_Glory_(40205465682).jpg">Double Glory (40205465682)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">马蹄涡 · GerritR<br><a href="https://commons.wikimedia.org/wiki/File:Horseshoe_Vortex_in_Fulda_I_(cropped).jpg">Horseshoe Vortex in Fulda I (cropped)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-        <p class="credit">网状云 · Franz van Duns<br><a href="https://commons.wikimedia.org/wiki/File:2023-07-22_-_Cirrocumulus_lacunosus_-_solitary_cloud_-_zenith_-_DSG1929-1.jpg">2023-07-22 - Cirrocumulus lacunosus - solitary cloud - zenith - DSG1929-1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">破片云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Scud_cloud_in_cumulonimbus_cloud.png">Scud cloud in cumulonimbus cloud</a> · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a></p>
-        <p class="credit">辐辏状云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulusradiatus001.jpg">Stratocumulusradiatus001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">彩虹轮辐 · Dirk Pons<br><a href="https://commons.wikimedia.org/wiki/File:Wagon_wheel_spoke_rainbow_with_antisolar_rays.jpg">Wagon wheel spoke rainbow with antisolar rays</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">反射虹 · Anthony DeLorenzo from Whitehorse, Yukon, Canada<br><a href="https://commons.wikimedia.org/wiki/File:Triple_Rainbow_(7788896284).jpg">Triple Rainbow (7788896284)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">层积云 · Chi King<br><a href="https://commons.wikimedia.org/wiki/File:500px_photo_(188691473).jpeg">500px photo (188691473)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">钩状云 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_cloud_(mare%27s_tail_cloud)_(late_afternoon,_10_June_2015)_(Virginia,_Minnesota,_USA)_3_(23486498695).jpg">Cirrus uncinus cloud (mare's tail cloud) (late afternoon, 10 June 2015) (Virginia, Minnesota, USA) 3 (23486498695)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">缟状云 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cumulus_velum_cloud_(9_August_2016)_(Yellowstone,_Wyoming,_USA)_1_(31012628894).jpg">Cumulus velum cloud (9 August 2016) (Yellowstone, Wyoming, USA) 1 (31012628894)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">脊状云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:ThinCirrusvertebratus.jpg">ThinCirrusvertebratus</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-      </section>
-    </article>
-    <footer>
-      <div>
-        <a href="./index.html#zh">支持首页</a>
-        <a href="./privacy.html#zh">隐私政策</a>
-        <a href="#zh">回到顶部</a>
-      </div>
-      联系支持 · <a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a>
-      <small>© 2026 Cloudiary</small>
-    </footer>
-  </div>
-  <div id="en" lang="en">
-    <header>
-      <nav aria-label="Site navigation">
-        <a class="brand" href="./index.html#en">Cloudiary</a>
-        <a href="./index.html#en">Support</a>
-        <a class="language" lang="zh-Hans" hreflang="zh-Hans" href="#zh">简体中文</a>
-      </nav>
-    </header>
-    <article aria-labelledby="en-title">
-      <div class="title">
-        <time datetime="2026-12-21">Updated December 21, 2026</time>
-        <h1 id="en-title">Terms of Use</h1>
-      </div>
-      <section>
-        <h2>Important information</h2>
-        <p>Welcome to Cloudiary. Please check who receives your photos, how subscriptions renew and what to back up before signing out. The <a href="./privacy.html#en">Privacy Policy</a> explains how we handle personal information and what you can control.</p>
-        <p><strong>AI identification is optional.</strong> When you start or retry identification, Cloudiary sends a resized copy of the one photo you select through its gateway to a third-party AI identification service. It identifies clouds and atmospheric optical phenomena and writes a short reflection. Manual classification does not send photos to this service. See sections 1 and 2 of the <a href="./privacy.html#en-ai">Privacy Policy</a> for recipients and processing details.</p>
-        <p><strong>Subscriptions renew automatically.</strong> Signing out or deleting your account does not cancel a subscription. <strong>Back up your work before signing out.</strong> Unsynced content may be lost.</p>
-      </section>
-      <section>
-        <h2>1. Scope and accounts</h2>
-        <p>These terms cover Cloudiary’s camera, photo imports, identification, collections, guides, receipt cards, widgets, sync and membership. You can skip sign-in and browse available local collections and guides. Features such as capture, identification, membership and sync require Sign in with Apple. Identification and sync require an internet connection.</p>
-        <p>Keep your Apple Account and device secure. In Settings → My Account, you can sign out or delete your account. Both clear in-app photos, records and drafts on this device. You can sign back in after signing out. <strong>Account deletion is irreversible</strong> and also revokes identification sessions on all devices. See the <a href="./privacy.html#en">Privacy Policy</a> for what remains.</p>
-      </section>
-      <section>
-        <h2>2. Your photos and records</h2>
-        <p>You and other rights holders keep your existing rights in photos and records. You allow Cloudiary to store, copy, resize and display content as needed for the actions you choose, and to send it to the relevant service when you use sync or identification. This permission is limited to those functions. It transfers no ownership and grants no rights to publish your content or use it in advertising.</p>
-        <p>Use only content you have the right to process. Obtain any necessary permission from others depicted or identified in the file. Check for faces, text and location details before sharing. Signing in or accepting these terms does not replace any separate permission required to share personal information with third-party AI.</p>
-      </section>
-      <section>
-        <h2>3. Results and corrections</h2>
-        <p>Overlapping clouds, lighting and framing can affect results. Classifications and reflections may be wrong. You can correct a result or classify the photo manually. Results and guides are for personal records and learning. <strong>Do not rely on them for forecasting, weather warnings or safety decisions.</strong></p>
-      </section>
-      <section>
-        <h2>4. Allowances and membership</h2>
-        <p>Collections, guides, widgets and all receipt styles are available to everyone. Devices using the same Cloudiary account share an allowance. The free allowance is currently 5 lifetime identifications. Monthly members get 60 per month and annual members get 150 per month. Annual plans are billed yearly with monthly allowance resets. Unused monthly allowances do not roll over. An upgrade within a cycle does not reset usage. Check the allowance on the membership page and the price and period on the App Store confirmation sheet.</p>
-        <p><strong>An identification counts when the gateway completes it successfully.</strong> An attempt may temporarily reserve a use. Failed or unmatched results do not count. Multiple classifications for one photo count as one use. If the app times out or loses the connection, the gateway may already have completed and counted the result. Retry from the original screen when possible. For 24 hours after success, the same account, request and photo can retrieve the cached result without a second charge against the allowance. A new successful request counts separately.</p>
-      </section>
-      <section>
-        <h2>5. Purchases, renewals and refunds</h2>
-        <p>The App Store handles payment. Benefits appear after the transaction and account match are verified and allowances sync. Pending approval, connectivity issues or plan changes may delay activation. If you were charged but benefits are missing, use your original Cloudiary account and the Apple Account used for purchase, then go to Settings → Restore Purchases. Contact us if needed before buying again.</p>
-        <p>You can turn off renewal in your Apple Account’s Subscriptions settings before renewal. Access usually continues through the paid period. Cancellation does not automatically issue a refund. You can request one from Apple. The outcome depends on Apple’s review and applicable law. Refunds, revocations and expiry may change your benefits.</p>
-        <p><a href="https://support.apple.com/en-us/118428">Manage subscriptions</a> · <a href="https://support.apple.com/en-us/118223">Request a refund</a></p>
-      </section>
-      <section>
-        <h2>6. Sync and backups</h2>
-        <p><strong>Deletions also sync.</strong> Turning off sync leaves existing cloud copies in place. Unsorted photos require a separate sync setting. Before changing devices, signing out, uninstalling or deleting your account, check that sync has finished and save important photos separately. Device failures, insufficient storage, sync conflicts or clearing local data can lead to loss.</p>
-      </section>
-      <section>
-        <h2>7. Acceptable use and intellectual property</h2>
-        <p>Do not upload unlawful or infringing material, misuse identification for unrelated content, impersonate others, bypass usage limits or disrupt the service. Cloudiary’s brand assets, interface design and original code belong to the developer. Third-party materials remain subject to their owners’ rights and licenses.</p>
-      </section>
-      <section>
-        <h2>8. Service changes and responsibility</h2>
-        <p>Maintenance, outages and changes to system or third-party services can affect features. If service or benefits are interrupted, contact support with relevant details. Each party is responsible as required by applicable law. <strong>These terms do not limit your statutory consumer rights or exclude liability that cannot lawfully be excluded.</strong></p>
-      </section>
-      <section>
-        <h2>9. Minors and disputes</h2>
-        <p>If you are a minor, review these terms and the <a href="./privacy.html#en">Privacy Policy</a> with a parent or guardian. Use Cloudiary with their guidance and obtain their consent where required, especially before uploading photos or purchasing a subscription.</p>
-        <p>The law applicable to your situation governs these terms and any disputes. You may contact us to seek a resolution, file a complaint, request mediation or bring a claim in a court with jurisdiction as permitted by law.</p>
-      </section>
-      <section>
-        <h2>10. Updates and contact</h2>
-        <p>The app and support site show the latest terms and revision date. Important changes to your rights or benefits will be communicated as required by applicable law. Contact Cloudiary with questions about these terms, membership or the service.</p>
-        <p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
-      </section>
-      <section>
-        <h2>11. Third-party licenses</h2>
-        <p>Cloudiary Round adapts the font metrics of ChillRoundF (© 2023 ChillType) under the <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>.</p>
-        <p>Cloudiary embeds Concise Pixel 10 (© 2026 <a href="https://github.com/yzdnn">yzdnn</a>, incorporating BoutiqueBitmap9x9, M+ BITMAP FONTS and BestTen-DOT) under the <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>.</p>
-        <p>Cloudiary uses interface icons from <a href="https://github.com/dqev/reicon#credits">Reicon</a> (© 2025 REICON) under the <a href="https://opensource.org/license/mit">MIT License</a>.</p>
-        <p>Example photos from Wikimedia Commons and Flickr include public domain, CC0, and the attribution-required Creative Commons (CC BY / CC BY-SA) works below. Photos are resized and compressed for display.</p>
-        <p class="credit">22-degree Halo · Sanskritidubey<br><a href="https://commons.wikimedia.org/wiki/File:Sun_halo_with_flower_silhouette.jpg">Sun halo with flower silhouette</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">Arcus · Thomas Bresson from Belfort, France<br><a href="https://commons.wikimedia.org/wiki/File:Arcus_cloud_(14639664417).jpg">Arcus cloud (14639664417)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Asperitas · Azmanova Natalia<br><a href="https://commons.wikimedia.org/wiki/File:Undulatus_asperitas_Bustubaevo_village_Bashkortostan_Russia.jpg">Undulatus asperitas Bustubaevo village Bashkortostan Russia</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">Cap Cloud · simonsimages<br><a href="https://commons.wikimedia.org/wiki/File:Banner_Cloud_formation_on_the_Matterhorn.jpg">Banner Cloud formation on the Matterhorn</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Cavum · ozz13x<br><a href="https://commons.wikimedia.org/wiki/File:Fallstreak_hole.jpg">Fallstreak hole</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Cirrocumulus · Winniepix<br><a href="https://commons.wikimedia.org/wiki/File:A_mackerel_sky_at_Capbreton,_France_(52427725125).jpg">A mackerel sky at Capbreton, France (52427725125)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Cirrostratus · Cristian Martín<br><a href="https://commons.wikimedia.org/wiki/File:2015_04_09_23_23_20_2_Jpg_(112274519).jpeg">2015 04 09 23 23 20 2 Jpg (112274519)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">Corona · Krzysiu<br><a href="https://commons.wikimedia.org/wiki/File:Moon_halo_22_in_Poland.jpg">Moon halo 22 in Poland</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">Distrail · i eated a cookie<br><a href="https://www.flickr.com/photos/41057838@N00/3758966781">https://www.flickr.com/photos/41057838@N00/3758966781</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Duplicatus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulus-altocumulus_undulatus_duplicatus_1.jpg">Stratocumulus-altocumulus undulatus duplicatus 1</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">Fibratus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_fibratus_(28112021).jpg">Cirrus fibratus (28112021)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">Floccus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_001.jpg">Altocumulus floccus 001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">Glory · Mike McBey<br><a href="https://commons.wikimedia.org/wiki/File:Double_Glory_(40205465682).jpg">Double Glory (40205465682)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Horseshoe Vortex · GerritR<br><a href="https://commons.wikimedia.org/wiki/File:Horseshoe_Vortex_in_Fulda_I_(cropped).jpg">Horseshoe Vortex in Fulda I (cropped)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-        <p class="credit">Lacunosus · Franz van Duns<br><a href="https://commons.wikimedia.org/wiki/File:2023-07-22_-_Cirrocumulus_lacunosus_-_solitary_cloud_-_zenith_-_DSG1929-1.jpg">2023-07-22 - Cirrocumulus lacunosus - solitary cloud - zenith - DSG1929-1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">Pannus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Scud_cloud_in_cumulonimbus_cloud.png">Scud cloud in cumulonimbus cloud</a> · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a></p>
-        <p class="credit">Radiatus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulusradiatus001.jpg">Stratocumulusradiatus001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">Rainbow Wheel · Dirk Pons<br><a href="https://commons.wikimedia.org/wiki/File:Wagon_wheel_spoke_rainbow_with_antisolar_rays.jpg">Wagon wheel spoke rainbow with antisolar rays</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="credit">Reflection Bow · Anthony DeLorenzo from Whitehorse, Yukon, Canada<br><a href="https://commons.wikimedia.org/wiki/File:Triple_Rainbow_(7788896284).jpg">Triple Rainbow (7788896284)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Stratocumulus · Chi King<br><a href="https://commons.wikimedia.org/wiki/File:500px_photo_(188691473).jpeg">500px photo (188691473)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-        <p class="credit">Uncinus · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_cloud_(mare%27s_tail_cloud)_(late_afternoon,_10_June_2015)_(Virginia,_Minnesota,_USA)_3_(23486498695).jpg">Cirrus uncinus cloud (mare's tail cloud) (late afternoon, 10 June 2015) (Virginia, Minnesota, USA) 3 (23486498695)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Velum · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cumulus_velum_cloud_(9_August_2016)_(Yellowstone,_Wyoming,_USA)_1_(31012628894).jpg">Cumulus velum cloud (9 August 2016) (Yellowstone, Wyoming, USA) 1 (31012628894)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
-        <p class="credit">Vertebratus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:ThinCirrusvertebratus.jpg">ThinCirrusvertebratus</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
-      </section>
-    </article>
-    <footer>
-      <div>
-        <a href="./index.html#en">Support</a>
-        <a href="./privacy.html#en">Privacy Policy</a>
-        <a href="#en">Back to top</a>
-      </div>
-      Contact support · <a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a>
-      <small>© 2026 Cloudiary</small>
-    </footer>
-  </div>
-</body>
-</html>
+  
+    @supports selector(:has(:target)) {
+      .edition {display:none}
+      .edition:target,.edition:has(:target),body:not(:has(.edition:target,.edition :target)) #zh {display:block}
+    }
+    details {position:relative}
+    summary {cursor:pointer;line-height:44px;color:var(--link)}
+    details div {display:grid;position:absolute;right:0;padding:6px 20px;min-width:146px;background:var(--canvas);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 28px var(--line)}
+    .links {text-align:center}
+    nav {gap:0.25rem 0.85rem}
+    @media (max-width:26rem){nav{font-size:.83rem;gap:.4rem}.brand{font-size:1rem}.brand::before{width:1.45rem;height:1.45rem}}
+    @media (max-width:22rem){.brand::before{display:none}}
+    section {scroll-margin-top:6rem}
+
+</style></head><body>
+<div class="edition" id="zh" lang="zh-Hans">
+<header><nav aria-label="使用条款"><a class="brand" href="./index.html#zh">Cloudiary</a>
+<a href="./index.html#zh">技术支持</a>
+<details><summary>简体中文</summary><div><a hreflang="en" lang="en" href="#en">English</a><a hreflang="zh-Hant" lang="zh-Hant" href="#zh-Hant">繁體中文</a><a hreflang="ja" lang="ja" href="#ja">日本語</a><a hreflang="ko" lang="ko" href="#ko">한국어</a></div></details></nav></header>
+<article aria-labelledby="zh-title"><div class="title"><time datetime="2026-12-26">更新于 2026 年 12 月 26 日</time><h1 id="zh-title">使用条款</h1></div>
+<section><h2>重要提示</h2>
+<p>欢迎使用云图鉴 Cloudiary。请留意照片会发给谁、订阅如何续费，以及退出前需要备份哪些内容。有关个人信息的处理和你的选择，请阅读《隐私政策》。</p>
+<p><strong>AI 识别由你选择。</strong> 主动识别或重试时，所选单张照片的缩小副本会经 Cloudiary 网关发给第三方 AI 识别服务，用于识别云类和大气光学现象、生成赏析。手动归类不向识别服务传图。接收方及处理方式见《隐私政策》第一、二节。</p>
+<p><strong>订阅会自动续费。</strong> 退出登录或删除账号不会取消订阅。<strong>退出前请先备份</strong>，本机尚未同步的内容可能无法找回。</p>
+</section>
+<section><h2>一、适用范围与账号</h2>
+<p>本条款适用于 Cloudiary 的拍摄、导入、识别、收藏、科普、小票、小组件、同步和会员服务。你可以跳过登录，浏览本机可用的收藏与科普。拍摄、识别、会员和同步等功能需要通过 Apple 登录。识别和同步需要联网。</p>
+<p>请妥善保管 Apple 账户和设备。你可在「设置 → 我的账号」退出登录或删除账号。两者都会清理本机 App 内的照片、记录和草稿。退出后可以重新登录。<strong>删除账号无法撤销</strong>，还会撤销各设备的识别会话。数据保留范围见《隐私政策》。</p>
+</section>
+<section><h2>二、你的照片与记录</h2>
+<p>你对照片和记录享有的权利仍归你或原权利人。为完成你选择的操作，你允许 Cloudiary 在必要范围内保存、复制、调整尺寸和展示相关内容，并在你使用同步或识别时传给相应服务处理。该许可仅限于提供这些功能，不转让所有权，也不授予公开发布或广告使用的权利。</p>
+<p>请只处理有权使用的内容。画面或原图信息涉及他人时，请先取得必要许可，分享前检查人物、文字与地点信息。登录或同意本条款不替代向第三方 AI 分享个人信息所需的单独许可。</p>
+</section>
+<section><h2>三、识别结果与纠错</h2>
+<p>云层重叠、光线和构图都会影响判断。分类和赏析可能不准确，你可以在结果页纠错，也可以手动归类。识别和科普内容仅供记录与学习，<strong>请勿用于专业气象预报、天气预警或安全决策</strong>。</p>
+</section>
+<section id="zh-membership"><h2>四、识别次数与会员</h2>
+<p>收藏、科普、小组件和全部小票样式向所有用户开放。同一 Cloudiary 账号在不同设备间共享次数。当前免费额度为终身 5 次，月卡每月 60 次，年卡每月 150 次。年卡按年付费、按月刷新次数。每月额度不结转，同周期升级不重置已用次数。购买前请核对会员页的额度和 App Store 确认页的价格与周期。</p>
+<p>终身收藏家为一次性购买，含 365 次识别，不会每年刷新。轻量包和超值包分别增加 30 次和 100 次，可重复购买。以上次数不设有效期。有订阅时先用当月次数，无订阅时先用剩余免费次数，再用永久次数。恢复购买不会重复发放已使用的次数。</p>
+<p>首发开放后 14 天内首次进入会员页的符合条件账号，可在首次进入起 72 小时内选择终身收藏家。已拥有或时限结束后不再显示该选项。终身收藏家可以另行订阅，购买不会取消已有订阅。已完成的增量包以原账号的服务端余额为准。订单退款或撤销后，相应权益和可用次数会调整。</p>
+<p><strong>以网关成功完成识别为计次依据。</strong> 处理期间可能暂占一次额度，未识别或处理失败不计次，一张照片识别出多类仍只计一次。客户端超时或断网时，网关可能已成功并计次。请优先在原页面重试，同账号、同请求、同一照片可在成功后 24 小时内复用缓存结果，不重复计次。重新发起的新请求成功后另计。</p>
+</section>
+<section><h2>五、购买、续费与退款</h2>
+<p>App Store 处理付款。交易和账号归属验证通过、额度同步后，会员权益才会显示。待批准、网络异常或切换方案可能延迟生效。若已扣款但权益未到账，请用原 Cloudiary 账号和购买时的 Apple 账户，在「设置 → 恢复购买」重试。仍有问题请联系我们，避免重复购买。</p>
+<p>订阅到期前可在 Apple 账户的「订阅」中取消自动续费。取消后通常可用至已付费周期结束。取消续费不会自动退款。你可以向 Apple 申请退款，结果按 Apple 的处理和适用法律确定。退款、撤销或到期可能改变权益。</p>
+<p><a href="https://support.apple.com/zh-cn/118428">管理订阅</a> · <a href="https://support.apple.com/zh-cn/118223">申请退款</a></p>
+</section>
+<section><h2>六、同步和备份</h2>
+<p><strong>同步也会传播删除操作。</strong> 关闭同步不会删除云端副本。待归类照片需另行开启同步。更换设备、退出、卸载或删除账号前，请确认同步已完成，并将重要照片另存。设备故障、空间不足、同步冲突或本机清理都可能造成数据丢失。</p>
+</section>
+<section><h2>七、使用规范与知识产权</h2>
+<p>请勿上传违法或侵权内容、滥用识别服务处理无关内容、冒用账号、绕过计次或干扰服务安全。Cloudiary 的品牌标识、界面设计和原创代码归开发者所有。第三方材料的权利归相应权利人，使用时须遵守其许可。</p>
+</section>
+<section><h2>八、服务变化与责任</h2>
+<p>维护、网络故障、系统或第三方服务变更可能影响部分功能。服务中断或权益异常时，请联系支持并提供必要的排查信息。各方依适用法律承担相应责任。<strong>本条款不限制你依法享有的消费者权利，也不免除依法不能免除的责任。</strong></p>
+</section>
+<section><h2>九、未成年人和争议处理</h2>
+<p>未成年人请与监护人一起阅读本条款和《隐私政策》，在监护人指导下使用，并在法律要求时先取得监护人同意，尤其是上传照片和购买订阅前。</p>
+<p>本条款及争议处理遵循适用于你的法律，包括当地强制性的消费者保护规定。遇到争议，可以先联系我们协商，也可以依法投诉、申请调解或向有管辖权的法院起诉。</p>
+</section>
+<section><h2>十、更新与联系</h2>
+<p>最新条款和更新日期见应用内及支持网站。涉及重要权益的变更，将按适用法律要求告知。对条款、会员或服务有疑问，请联系 Cloudiary。</p>
+<p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
+</section>
+<section><h2>十一、第三方授权</h2>
+<p>Cloudiary Round 字体基于 ChillRoundF（© 2023 ChillType）调整字形度量，采用 <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>。</p>
+<p>Cloudiary 内嵌 Concise Pixel 10 像素字体（© 2026 <a href="https://github.com/yzdnn">yzdnn</a>，融合 BoutiqueBitmap9x9、M+ BITMAP FONTS 与 BestTen-DOT 等开源点阵字体），采用 <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>。</p>
+<p>应用内界面图标采用 <a href="https://github.com/dqev/reicon#credits">Reicon</a>（© 2025 REICON），遵循 <a href="https://opensource.org/license/mit">MIT License</a>。</p>
+<p>云类示例照片来自 Wikimedia Commons 及 Flickr，包括公有领域、CC0 以及下方需署名的知识共享（CC BY / CC BY-SA）作品。照片按展示需要缩放和压缩。</p>
+<p class="credit">22 度晕 · Sanskritidubey<br><a href="https://commons.wikimedia.org/wiki/File:Sun_halo_with_flower_silhouette.jpg">Sun halo with flower silhouette</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">弧状云 · Thomas Bresson from Belfort, France<br><a href="https://commons.wikimedia.org/wiki/File:Arcus_cloud_(14639664417).jpg">Arcus cloud (14639664417)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">糙面云 · Azmanova Natalia<br><a href="https://commons.wikimedia.org/wiki/File:Undulatus_asperitas_Bustubaevo_village_Bashkortostan_Russia.jpg">Undulatus asperitas Bustubaevo village Bashkortostan Russia</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">山帽云 · simonsimages<br><a href="https://commons.wikimedia.org/wiki/File:Banner_Cloud_formation_on_the_Matterhorn.jpg">Banner Cloud formation on the Matterhorn</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">穿洞云 · ozz13x<br><a href="https://commons.wikimedia.org/wiki/File:Fallstreak_hole.jpg">Fallstreak hole</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">卷积云 · Winniepix<br><a href="https://commons.wikimedia.org/wiki/File:A_mackerel_sky_at_Capbreton,_France_(52427725125).jpg">A mackerel sky at Capbreton, France (52427725125)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">卷层云 · Cristian Martín<br><a href="https://commons.wikimedia.org/wiki/File:2015_04_09_23_23_20_2_Jpg_(112274519).jpeg">2015 04 09 23 23 20 2 Jpg (112274519)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">华 · Krzysiu<br><a href="https://commons.wikimedia.org/wiki/File:Moon_halo_22_in_Poland.jpg">Moon halo 22 in Poland</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">消散尾迹云 · i eated a cookie<br><a href="https://www.flickr.com/photos/41057838@N00/3758966781">https://www.flickr.com/photos/41057838@N00/3758966781</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">复云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulus-altocumulus_undulatus_duplicatus_1.jpg">Stratocumulus-altocumulus undulatus duplicatus 1</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">纤维状云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_fibratus_(28112021).jpg">Cirrus fibratus (28112021)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">絮状云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_001.jpg">Altocumulus floccus 001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">宝光 · Mike McBey<br><a href="https://commons.wikimedia.org/wiki/File:Double_Glory_(40205465682).jpg">Double Glory (40205465682)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">马蹄涡 · GerritR<br><a href="https://commons.wikimedia.org/wiki/File:Horseshoe_Vortex_in_Fulda_I_(cropped).jpg">Horseshoe Vortex in Fulda I (cropped)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<p class="credit">网状云 · Franz van Duns<br><a href="https://commons.wikimedia.org/wiki/File:2023-07-22_-_Cirrocumulus_lacunosus_-_solitary_cloud_-_zenith_-_DSG1929-1.jpg">2023-07-22 - Cirrocumulus lacunosus - solitary cloud - zenith - DSG1929-1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">破片云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Scud_cloud_in_cumulonimbus_cloud.png">Scud cloud in cumulonimbus cloud</a> · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a></p>
+<p class="credit">辐辏状云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulusradiatus001.jpg">Stratocumulusradiatus001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">彩虹轮辐 · Dirk Pons<br><a href="https://commons.wikimedia.org/wiki/File:Wagon_wheel_spoke_rainbow_with_antisolar_rays.jpg">Wagon wheel spoke rainbow with antisolar rays</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">反射虹 · Anthony DeLorenzo from Whitehorse, Yukon, Canada<br><a href="https://commons.wikimedia.org/wiki/File:Triple_Rainbow_(7788896284).jpg">Triple Rainbow (7788896284)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">密卷云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_spissatus_cumulonimbogenitus_2.jpg">Cirrus spissatus cumulonimbogenitus 2</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">层积云 · Chi King<br><a href="https://commons.wikimedia.org/wiki/File:500px_photo_(188691473).jpeg">500px photo (188691473)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">钩状云 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_cloud_(mare&#x27;s_tail_cloud)_(late_afternoon,_10_June_2015)_(Virginia,_Minnesota,_USA)_3_(23486498695).jpg">Cirrus uncinus cloud (mare&#x27;s tail cloud) (late afternoon, 10 June 2015) (Virginia, Minnesota, USA) 3 (23486498695)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">缟状云 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cumulus_velum_cloud_(9_August_2016)_(Yellowstone,_Wyoming,_USA)_1_(31012628894).jpg">Cumulus velum cloud (9 August 2016) (Yellowstone, Wyoming, USA) 1 (31012628894)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">脊状云 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:ThinCirrusvertebratus.jpg">ThinCirrusvertebratus</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+</section>
+</article><footer><div><a href="./index.html#zh">技术支持</a><a href="./privacy.html#zh">隐私政策</a><a href="#zh">回到顶部</a></div><small>© 2026 Cloudiary</small></footer></div>
+<div class="edition" id="en" lang="en">
+<header><nav aria-label="Terms of Use"><a class="brand" href="./index.html#en">Cloudiary</a>
+<a href="./index.html#en">Support</a>
+<details><summary>English</summary><div><a hreflang="zh-Hans" lang="zh-Hans" href="#zh">简体中文</a><a hreflang="zh-Hant" lang="zh-Hant" href="#zh-Hant">繁體中文</a><a hreflang="ja" lang="ja" href="#ja">日本語</a><a hreflang="ko" lang="ko" href="#ko">한국어</a></div></details></nav></header>
+<article aria-labelledby="en-title"><div class="title"><time datetime="2026-12-26">Updated December 26, 2026</time><h1 id="en-title">Terms of Use</h1></div>
+<section><h2>Important information</h2>
+<p>Welcome to Cloudiary. Please check who receives your photos, how subscriptions renew and what to back up before signing out. The Privacy Policy explains how we handle personal information and what you can control.</p>
+<p><strong>AI identification is optional.</strong> When you start or retry identification, Cloudiary sends a resized copy of the one photo you select through its gateway to a third-party AI identification service. It identifies clouds and atmospheric optical phenomena and writes a short reflection. Manual classification does not send photos to this service. See sections 1 and 2 of the Privacy Policy for recipients and processing details.</p>
+<p><strong>Subscriptions renew automatically.</strong> Signing out or deleting your account does not cancel a subscription. <strong>Back up your work before signing out.</strong> Unsynced content may be lost.</p>
+</section>
+<section><h2>1. Scope and accounts</h2>
+<p>These terms cover Cloudiary’s camera, photo imports, identification, collections, guides, receipt cards, widgets, sync and membership. You can skip sign-in and browse available local collections and guides. Features such as capture, identification, membership and sync require Sign in with Apple. Identification and sync require an internet connection.</p>
+<p>Keep your Apple Account and device secure. In Settings → My Account, you can sign out or delete your account. Both clear in-app photos, records and drafts on this device. You can sign back in after signing out. <strong>Account deletion is irreversible</strong> and also revokes identification sessions on all devices. See the Privacy Policy for what remains.</p>
+</section>
+<section><h2>2. Your photos and records</h2>
+<p>You and other rights holders keep your existing rights in photos and records. You allow Cloudiary to store, copy, resize and display content as needed for the actions you choose, and to send it to the relevant service when you use sync or identification. This permission is limited to those functions. It transfers no ownership and grants no rights to publish your content or use it in advertising.</p>
+<p>Use only content you have the right to process. Obtain any necessary permission from others depicted or identified in the file. Check for faces, text and location details before sharing. Signing in or accepting these terms does not replace any separate permission required to share personal information with third-party AI.</p>
+</section>
+<section><h2>3. Results and corrections</h2>
+<p>Overlapping clouds, lighting and framing can affect results. Classifications and reflections may be wrong. You can correct a result or classify the photo manually. Results and guides are for personal records and learning. <strong>Do not rely on them for forecasting, weather warnings or safety decisions.</strong></p>
+</section>
+<section id="en-membership"><h2>4. Allowances and membership</h2>
+<p>Collections, guides, widgets and all receipt styles are available to everyone. Devices using the same Cloudiary account share an allowance. The free allowance is currently 5 lifetime identifications. Monthly members get 60 per month and annual members get 150 per month. Annual plans are billed yearly with monthly allowance resets. Unused monthly allowances do not roll over. An upgrade within a cycle does not reset usage. Check the allowance on the membership page and the price and period on the App Store confirmation sheet.</p>
+<p>Lifetime Collector includes 365 scans once, without annual refills. Light and Value packs add 30 or 100 scans and can be purchased repeatedly. These scans never expire. Monthly subscription scans, or remaining free scans without a subscription, are used before permanent scans. Restoring purchases does not replenish used scans.</p>
+<p>Eligible accounts that first open Membership in the first 14 days of launch have 72 hours from that visit to choose Lifetime Collector. The option disappears after purchase or expiry. Lifetime collectors may also subscribe. A one-time purchase does not cancel a subscription. Completed pack balances are kept on the original account on the server. Refunds or revocations adjust the applicable benefits and credits.</p>
+<p><strong>An identification counts when the gateway completes it successfully.</strong> An attempt may temporarily reserve a use. Failed or unmatched results do not count. Multiple classifications for one photo count as one use. If the app times out or loses the connection, the gateway may already have completed and counted the result. Retry from the original screen when possible. For 24 hours after success, the same account, request and photo can retrieve the cached result without a second charge against the allowance. A new successful request counts separately.</p>
+</section>
+<section><h2>5. Purchases, renewals and refunds</h2>
+<p>The App Store handles payment. Benefits appear after the transaction and account match are verified and allowances sync. Pending approval, connectivity issues or plan changes may delay activation. If you were charged but benefits are missing, use your original Cloudiary account and the Apple Account used for purchase, then go to Settings → Restore Purchases. Contact us if needed before buying again.</p>
+<p>You can turn off renewal in your Apple Account’s Subscriptions settings before renewal. Access usually continues through the paid period. Cancellation does not automatically issue a refund. You can request one from Apple. The outcome depends on Apple’s review and applicable law. Refunds, revocations and expiry may change your benefits.</p>
+<p><a href="https://support.apple.com/en-us/118428">Manage subscriptions</a> · <a href="https://support.apple.com/en-us/118223">Request a refund</a></p>
+</section>
+<section><h2>6. Sync and backups</h2>
+<p><strong>Deletions also sync.</strong> Turning off sync leaves existing cloud copies in place. Unsorted photos require a separate sync setting. Before changing devices, signing out, uninstalling or deleting your account, check that sync has finished and save important photos separately. Device failures, insufficient storage, sync conflicts or clearing local data can lead to loss.</p>
+</section>
+<section><h2>7. Acceptable use and intellectual property</h2>
+<p>Do not upload unlawful or infringing material, misuse identification for unrelated content, impersonate others, bypass usage limits or disrupt the service. Cloudiary’s brand assets, interface design and original code belong to the developer. Third-party materials remain subject to their owners’ rights and licenses.</p>
+</section>
+<section><h2>8. Service changes and responsibility</h2>
+<p>Maintenance, outages and changes to system or third-party services can affect features. If service or benefits are interrupted, contact support with relevant details. Each party is responsible as required by applicable law. <strong>These terms do not limit your statutory consumer rights or exclude liability that cannot lawfully be excluded.</strong></p>
+</section>
+<section><h2>9. Minors and disputes</h2>
+<p>If you are a minor, review these terms and the Privacy Policy with a parent or guardian. Use Cloudiary with their guidance and obtain their consent where required, especially before uploading photos or purchasing a subscription.</p>
+<p>The law applicable to your situation governs these terms and any disputes. You may contact us to seek a resolution, file a complaint, request mediation or bring a claim in a court with jurisdiction as permitted by law.</p>
+</section>
+<section><h2>10. Updates and contact</h2>
+<p>The app and support site show the latest terms and revision date. Important changes to your rights or benefits will be communicated as required by applicable law. Contact Cloudiary with questions about these terms, membership or the service.</p>
+<p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
+</section>
+<section><h2>11. Third-party licenses</h2>
+<p>Cloudiary Round adapts the font metrics of ChillRoundF (© 2023 ChillType) under the <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>.</p>
+<p>Cloudiary embeds Concise Pixel 10 (© 2026 <a href="https://github.com/yzdnn">yzdnn</a>, incorporating BoutiqueBitmap9x9, M+ BITMAP FONTS and BestTen-DOT) under the <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>.</p>
+<p>Cloudiary uses interface icons from <a href="https://github.com/dqev/reicon#credits">Reicon</a> (© 2025 REICON) under the <a href="https://opensource.org/license/mit">MIT License</a>.</p>
+<p>Example photos from Wikimedia Commons and Flickr include public domain, CC0, and the attribution-required Creative Commons (CC BY / CC BY-SA) works below. Photos are resized and compressed for display.</p>
+<p class="credit">22-degree Halo · Sanskritidubey<br><a href="https://commons.wikimedia.org/wiki/File:Sun_halo_with_flower_silhouette.jpg">Sun halo with flower silhouette</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">Arcus · Thomas Bresson from Belfort, France<br><a href="https://commons.wikimedia.org/wiki/File:Arcus_cloud_(14639664417).jpg">Arcus cloud (14639664417)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Asperitas · Azmanova Natalia<br><a href="https://commons.wikimedia.org/wiki/File:Undulatus_asperitas_Bustubaevo_village_Bashkortostan_Russia.jpg">Undulatus asperitas Bustubaevo village Bashkortostan Russia</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">Cap Cloud · simonsimages<br><a href="https://commons.wikimedia.org/wiki/File:Banner_Cloud_formation_on_the_Matterhorn.jpg">Banner Cloud formation on the Matterhorn</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Cavum · ozz13x<br><a href="https://commons.wikimedia.org/wiki/File:Fallstreak_hole.jpg">Fallstreak hole</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Cirrocumulus · Winniepix<br><a href="https://commons.wikimedia.org/wiki/File:A_mackerel_sky_at_Capbreton,_France_(52427725125).jpg">A mackerel sky at Capbreton, France (52427725125)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Cirrostratus · Cristian Martín<br><a href="https://commons.wikimedia.org/wiki/File:2015_04_09_23_23_20_2_Jpg_(112274519).jpeg">2015 04 09 23 23 20 2 Jpg (112274519)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">Corona · Krzysiu<br><a href="https://commons.wikimedia.org/wiki/File:Moon_halo_22_in_Poland.jpg">Moon halo 22 in Poland</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">Distrail · i eated a cookie<br><a href="https://www.flickr.com/photos/41057838@N00/3758966781">https://www.flickr.com/photos/41057838@N00/3758966781</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Duplicatus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulus-altocumulus_undulatus_duplicatus_1.jpg">Stratocumulus-altocumulus undulatus duplicatus 1</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">Fibratus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_fibratus_(28112021).jpg">Cirrus fibratus (28112021)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">Floccus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_001.jpg">Altocumulus floccus 001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">Glory · Mike McBey<br><a href="https://commons.wikimedia.org/wiki/File:Double_Glory_(40205465682).jpg">Double Glory (40205465682)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Horseshoe Vortex · GerritR<br><a href="https://commons.wikimedia.org/wiki/File:Horseshoe_Vortex_in_Fulda_I_(cropped).jpg">Horseshoe Vortex in Fulda I (cropped)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<p class="credit">Lacunosus · Franz van Duns<br><a href="https://commons.wikimedia.org/wiki/File:2023-07-22_-_Cirrocumulus_lacunosus_-_solitary_cloud_-_zenith_-_DSG1929-1.jpg">2023-07-22 - Cirrocumulus lacunosus - solitary cloud - zenith - DSG1929-1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">Pannus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Scud_cloud_in_cumulonimbus_cloud.png">Scud cloud in cumulonimbus cloud</a> · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a></p>
+<p class="credit">Radiatus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulusradiatus001.jpg">Stratocumulusradiatus001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">Rainbow Wheel · Dirk Pons<br><a href="https://commons.wikimedia.org/wiki/File:Wagon_wheel_spoke_rainbow_with_antisolar_rays.jpg">Wagon wheel spoke rainbow with antisolar rays</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">Reflection Bow · Anthony DeLorenzo from Whitehorse, Yukon, Canada<br><a href="https://commons.wikimedia.org/wiki/File:Triple_Rainbow_(7788896284).jpg">Triple Rainbow (7788896284)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Spissatus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_spissatus_cumulonimbogenitus_2.jpg">Cirrus spissatus cumulonimbogenitus 2</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">Stratocumulus · Chi King<br><a href="https://commons.wikimedia.org/wiki/File:500px_photo_(188691473).jpeg">500px photo (188691473)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">Uncinus · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_cloud_(mare&#x27;s_tail_cloud)_(late_afternoon,_10_June_2015)_(Virginia,_Minnesota,_USA)_3_(23486498695).jpg">Cirrus uncinus cloud (mare&#x27;s tail cloud) (late afternoon, 10 June 2015) (Virginia, Minnesota, USA) 3 (23486498695)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Velum · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cumulus_velum_cloud_(9_August_2016)_(Yellowstone,_Wyoming,_USA)_1_(31012628894).jpg">Cumulus velum cloud (9 August 2016) (Yellowstone, Wyoming, USA) 1 (31012628894)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">Vertebratus · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:ThinCirrusvertebratus.jpg">ThinCirrusvertebratus</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+</section>
+</article><footer><div><a href="./index.html#en">Support</a><a href="./privacy.html#en">Privacy Policy</a><a href="#en">Back to top</a></div><small>© 2026 Cloudiary</small></footer></div>
+<div class="edition" id="zh-Hant" lang="zh-Hant">
+<header><nav aria-label="使用條款"><a class="brand" href="./index.html#zh-Hant">Cloudiary</a>
+<a href="./index.html#zh-Hant">技術支援</a>
+<details><summary>繁體中文</summary><div><a hreflang="zh-Hans" lang="zh-Hans" href="#zh">简体中文</a><a hreflang="en" lang="en" href="#en">English</a><a hreflang="ja" lang="ja" href="#ja">日本語</a><a hreflang="ko" lang="ko" href="#ko">한국어</a></div></details></nav></header>
+<article aria-labelledby="zh-Hant-title"><div class="title"><time datetime="2026-12-26">更新於 2026 年 12 月 26 日</time><h1 id="zh-Hant-title">使用條款</h1></div>
+<section><h2>重要提示</h2>
+<p>歡迎使用雲圖鑒 Cloudiary。請留意照片會發給誰、訂閱如何續費，以及退出前需要備份哪些內容。有關個人資訊的處理和你的選擇，請閱讀《隱私權政策》。</p>
+<p><strong>AI 辨識由你選擇。</strong> 主動辨識或重試時，所選單張照片的縮小副本會經 Cloudiary 閘道發給第三方 AI 辨識服務，用於辨識雲類和大氣光學現象、生成賞析。手動歸類不向辨識服務傳圖。接收方及處理方式見《隱私權政策》第一、二節。</p>
+<p><strong>訂閱會自動續費。</strong> 退出登錄或刪除帳號不會取消訂閱。<strong>退出前請先備份</strong>，本機尚未同步的內容可能無法找回。</p>
+</section>
+<section><h2>一、適用範圍與帳號</h2>
+<p>本條款適用於 Cloudiary 的拍攝、導入、辨識、收藏、科普、收據、小工具、同步和會員服務。你可以跳過登錄，瀏覽本機可用的收藏與科普。拍攝、辨識、會員和同步等功能需要透過 Apple 登錄。辨識和同步需要聯網。</p>
+<p>請妥善保管 Apple 帳戶和裝置。你可在「設定 → 我的帳號」退出登錄或刪除帳號。兩者都會清理本機 App 內的照片、記錄和草稿。退出後可以重新登錄。<strong>刪除帳號無法撤銷</strong>，還會撤銷各裝置的辨識會話。資料保留範圍見《隱私權政策》。</p>
+</section>
+<section><h2>二、你的照片與記錄</h2>
+<p>你對照片和記錄享有的權利仍歸你或原權利人。為完成你選擇的操作，你允許 Cloudiary 在必要範圍內保存、複製、調整尺寸和展示相關內容，並在你使用同步或辨識時傳給相應服務處理。該許可僅限於提供這些功能，不轉讓所有權，也不授予公開發佈或廣告使用的權利。</p>
+<p>請只處理有權使用的內容。畫面或原圖資訊涉及他人時，請先取得必要許可，分享前檢查人物、文字與地點資訊。登錄或同意本條款不替代向第三方 AI 分享個人資訊所需的單獨許可。</p>
+</section>
+<section><h2>三、辨識結果與更正</h2>
+<p>雲層重疊、光線和構圖都會影響判斷。分類和賞析可能不準確，你可以在結果頁糾錯，也可以手動歸類。辨識和科普內容僅供記錄與學習，<strong>請勿用於專業氣象預報、天氣預警或安全決策</strong>。</p>
+</section>
+<section id="zh-Hant-membership"><h2>四、辨識次數與會員</h2>
+<p>收藏、科普、小工具和全部收據樣式向所有使用者開放。同一 Cloudiary 帳號在不同裝置間共享次數。當前免費額度為終身 5 次，月卡每月 60 次，年卡每月 150 次。年卡按年付費、按月刷新次數。每月額度不結轉，同週期升級不重置已用次數。購買前請核對會員頁的額度和 App Store 確認頁的價格與週期。</p>
+<p>終身收藏家為一次性購買，含 365 次辨識，不會每年更新。輕量包和超值包分別增加 30 次和 100 次，可重複購買。以上次數不設有效期。有訂閱時優先使用當月次數，無訂閱時先用剩餘免費次數，再用永久次數。恢復購買不會補回已使用的次數。</p>
+<p>首發開放後 14 天內首次進入會員頁的符合資格帳號，自首次進入起 72 小時內可選擇終身收藏家。已擁有或期限結束後不再顯示。終身收藏家可另行訂閱，購買不會取消原有訂閱。已完成的加購包以原帳號的伺服器餘額為準。退款或撤銷訂單後，相應權益及可用次數會調整。</p>
+<p><strong>以閘道成功完成辨識為計次依據。</strong> 處理期間可能暫佔一次額度，未辨識或處理失敗不計次，一張照片辨識出多類仍只計一次。客戶端超時或斷網時，閘道可能已成功並計次。請優先在原頁面重試，同帳號、同請求、同一照片可在成功後 24 小時內復用快取結果，不重復計次。重新發起的新請求成功後另計。</p>
+</section>
+<section><h2>五、購買、續費與退款</h2>
+<p>App Store 處理付款。交易和帳號歸屬驗證透過、額度同步後，會員權益才會顯示。待批准、網路異常或切換方案可能延遲生效。若已扣款但權益未到賬，請用原 Cloudiary 帳號和購買時的 Apple 帳戶，在「設定 → 恢復購買」重試。仍有問題請聯絡我們，避免重復購買。</p>
+<p>訂閱到期前可在 Apple 帳戶的「訂閱」中取消自動續費。取消後通常可用至已付費週期結束。取消續費不會自動退款。你可以向 Apple 申請退款，結果按 Apple 的處理和適用法律確定。退款、撤銷或到期可能改變權益。</p>
+<p><a href="https://support.apple.com/zh-tw/118428">管理訂閱</a> · <a href="https://support.apple.com/zh-tw/118223">申請退款</a></p>
+</section>
+<section><h2>六、同步和備份</h2>
+<p><strong>同步也會傳播刪除操作。</strong> 關閉同步不會刪除雲端副本。待歸類照片需另行開啓同步。更換裝置、退出、卸載或刪除帳號前，請確認同步已完成，並將重要照片另存。裝置故障、空間不足、同步衝突或本機清理都可能造成資料丟失。</p>
+</section>
+<section><h2>七、使用規範與知識產權</h2>
+<p>請勿上傳違法或侵權內容、濫用辨識服務處理無關內容、冒用帳號、繞過計次或干擾服務安全。Cloudiary 的品牌標識、介面設計和原創代碼歸開發者所有。第三方材料的權利歸相應權利人，使用時須遵守其許可。</p>
+</section>
+<section><h2>八、服務變化與責任</h2>
+<p>維護、網路故障、系統或第三方服務變更可能影響部分功能。服務中斷或權益異常時，請聯絡支援並提供必要的排查資訊。各方依適用法律承擔相應責任。<strong>本條款不限制你依法享有的消費者權利，也不免除依法不能免除的責任。</strong></p>
+</section>
+<section><h2>九、未成年人和爭議處理</h2>
+<p>未成年人請與監護人一起閱讀本條款和《隱私權政策》，在監護人指導下使用，並在法律要求時先取得監護人同意，尤其是上傳照片和購買訂閱前。</p>
+<p>本條款及爭議處理遵循適用於你的法律，包括當地強制性的消費者保護規定。遇到爭議，可以先聯絡我們協商，也可以依法投訴、申請調解或向有管轄權的法院起訴。</p>
+</section>
+<section><h2>十、更新與聯繫</h2>
+<p>最新條款和更新日期見應用內及支援網站。涉及重要權益的變更，將按適用法律要求告知。對條款、會員或服務有疑問，請聯絡 Cloudiary。</p>
+<p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
+</section>
+<section><h2>十一、第三方授權</h2>
+<p>Cloudiary Round 字體基於 ChillRoundF（© 2023 ChillType）調整字形度量，採用 <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>。</p>
+<p>Cloudiary 內嵌 Concise Pixel 10 像素字體（© 2026 <a href="https://github.com/yzdnn">yzdnn</a>，融合 BoutiqueBitmap9x9、M+ BITMAP FONTS 與 BestTen-DOT 等開源點陣字體），採用 <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>。</p>
+<p>應用內介面圖示採用 <a href="https://github.com/dqev/reicon#credits">Reicon</a>（© 2025 REICON），遵循 <a href="https://opensource.org/license/mit">MIT License</a>。</p>
+<p>雲類示例照片來自 Wikimedia Commons 及 Flickr，包括公有領域、CC0 以及下方需署名的知識共享（CC BY / CC BY-SA）作品。照片按展示需要縮放和壓縮。</p>
+<p class="credit">22 度暈 · Sanskritidubey<br><a href="https://commons.wikimedia.org/wiki/File:Sun_halo_with_flower_silhouette.jpg">Sun halo with flower silhouette</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">弧狀雲 · Thomas Bresson from Belfort, France<br><a href="https://commons.wikimedia.org/wiki/File:Arcus_cloud_(14639664417).jpg">Arcus cloud (14639664417)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">糙面雲 · Azmanova Natalia<br><a href="https://commons.wikimedia.org/wiki/File:Undulatus_asperitas_Bustubaevo_village_Bashkortostan_Russia.jpg">Undulatus asperitas Bustubaevo village Bashkortostan Russia</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">山帽雲 · simonsimages<br><a href="https://commons.wikimedia.org/wiki/File:Banner_Cloud_formation_on_the_Matterhorn.jpg">Banner Cloud formation on the Matterhorn</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">穿洞雲 · ozz13x<br><a href="https://commons.wikimedia.org/wiki/File:Fallstreak_hole.jpg">Fallstreak hole</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">卷積雲 · Winniepix<br><a href="https://commons.wikimedia.org/wiki/File:A_mackerel_sky_at_Capbreton,_France_(52427725125).jpg">A mackerel sky at Capbreton, France (52427725125)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">卷層雲 · Cristian Martín<br><a href="https://commons.wikimedia.org/wiki/File:2015_04_09_23_23_20_2_Jpg_(112274519).jpeg">2015 04 09 23 23 20 2 Jpg (112274519)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">華 · Krzysiu<br><a href="https://commons.wikimedia.org/wiki/File:Moon_halo_22_in_Poland.jpg">Moon halo 22 in Poland</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">消散尾跡雲 · i eated a cookie<br><a href="https://www.flickr.com/photos/41057838@N00/3758966781">https://www.flickr.com/photos/41057838@N00/3758966781</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">復雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulus-altocumulus_undulatus_duplicatus_1.jpg">Stratocumulus-altocumulus undulatus duplicatus 1</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">纖維狀雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_fibratus_(28112021).jpg">Cirrus fibratus (28112021)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">絮狀雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_001.jpg">Altocumulus floccus 001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">寶光 · Mike McBey<br><a href="https://commons.wikimedia.org/wiki/File:Double_Glory_(40205465682).jpg">Double Glory (40205465682)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">馬蹄渦 · GerritR<br><a href="https://commons.wikimedia.org/wiki/File:Horseshoe_Vortex_in_Fulda_I_(cropped).jpg">Horseshoe Vortex in Fulda I (cropped)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<p class="credit">網狀雲 · Franz van Duns<br><a href="https://commons.wikimedia.org/wiki/File:2023-07-22_-_Cirrocumulus_lacunosus_-_solitary_cloud_-_zenith_-_DSG1929-1.jpg">2023-07-22 - Cirrocumulus lacunosus - solitary cloud - zenith - DSG1929-1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">破片雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Scud_cloud_in_cumulonimbus_cloud.png">Scud cloud in cumulonimbus cloud</a> · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a></p>
+<p class="credit">輻輳狀雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulusradiatus001.jpg">Stratocumulusradiatus001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">彩虹輪輻 · Dirk Pons<br><a href="https://commons.wikimedia.org/wiki/File:Wagon_wheel_spoke_rainbow_with_antisolar_rays.jpg">Wagon wheel spoke rainbow with antisolar rays</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">反射虹 · Anthony DeLorenzo from Whitehorse, Yukon, Canada<br><a href="https://commons.wikimedia.org/wiki/File:Triple_Rainbow_(7788896284).jpg">Triple Rainbow (7788896284)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">密捲雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_spissatus_cumulonimbogenitus_2.jpg">Cirrus spissatus cumulonimbogenitus 2</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">層積雲 · Chi King<br><a href="https://commons.wikimedia.org/wiki/File:500px_photo_(188691473).jpeg">500px photo (188691473)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">鈎狀雲 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_cloud_(mare&#x27;s_tail_cloud)_(late_afternoon,_10_June_2015)_(Virginia,_Minnesota,_USA)_3_(23486498695).jpg">Cirrus uncinus cloud (mare&#x27;s tail cloud) (late afternoon, 10 June 2015) (Virginia, Minnesota, USA) 3 (23486498695)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">縞狀雲 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cumulus_velum_cloud_(9_August_2016)_(Yellowstone,_Wyoming,_USA)_1_(31012628894).jpg">Cumulus velum cloud (9 August 2016) (Yellowstone, Wyoming, USA) 1 (31012628894)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">脊狀雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:ThinCirrusvertebratus.jpg">ThinCirrusvertebratus</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+</section>
+</article><footer><div><a href="./index.html#zh-Hant">技術支援</a><a href="./privacy.html#zh-Hant">隱私權政策</a><a href="#zh-Hant">回到頂端</a></div><small>© 2026 Cloudiary</small></footer></div>
+<div class="edition" id="ja" lang="ja">
+<header><nav aria-label="利用規約"><a class="brand" href="./index.html#ja">Cloudiary</a>
+<a href="./index.html#ja">サポート</a>
+<details><summary>日本語</summary><div><a hreflang="zh-Hans" lang="zh-Hans" href="#zh">简体中文</a><a hreflang="en" lang="en" href="#en">English</a><a hreflang="zh-Hant" lang="zh-Hant" href="#zh-Hant">繁體中文</a><a hreflang="ko" lang="ko" href="#ko">한국어</a></div></details></nav></header>
+<article aria-labelledby="ja-title"><div class="title"><time datetime="2026-12-26">2026年12月26日更新</time><h1 id="ja-title">利用規約</h1></div>
+<section><h2>重要なお知らせ</h2>
+<p>Cloudiaryへようこそ。写真の送信先、サブスクリプションの更新方法、サインアウト前にバックアップが必要なデータをご確認ください。個人情報の取り扱いと、利用者が選択できることについては「プライバシーポリシー」をお読みください。</p>
+<p><strong>AIによる識別を利用するかどうかは、ご自身で選べます。</strong> 識別を開始したり再試行したりすると、選択した写真1枚の縮小コピーが、Cloudiaryのゲートウェイを通じて第三者のAI識別サービスに送られます。このサービスは雲の種類や大気光学現象を識別し、写真に添える文章を作成します。手動で分類する場合、写真は識別サービスに送信されません。送信先と処理方法については「プライバシーポリシー」の第1節と第2節をご覧ください。</p>
+<p><strong>サブスクリプションは自動更新されます。</strong> サインアウトやアカウントの削除を行っても、サブスクリプションは解約されません。<strong>サインアウトする前にバックアップを取ってください。</strong> このデバイス上の未同期のデータは復元できなくなる場合があります。</p>
+</section>
+<section><h2>1. 適用範囲とアカウント</h2>
+<p>本規約は、Cloudiaryの撮影、読み込み、識別、コレクション、雲の解説、レシート、ウィジェット、同期および会員向けサービスに適用されます。サインインをスキップしても、このデバイスで利用できるコレクションや雲の解説を閲覧できます。撮影、識別、会員向けサービス、同期などの利用には「Appleでサインイン」が必要です。識別と同期にはインターネット接続が必要です。</p>
+<p>Apple Accountとデバイスは適切に管理してください。「設定」→「マイアカウント」でサインアウトやアカウントの削除ができます。どちらの場合も、このデバイスのアプリ内にある写真、記録、下書きが削除されます。サインアウト後は再びサインインできます。<strong>アカウントの削除は取り消せません。</strong> すべてのデバイスで識別用のセッションも無効になります。削除後も保持されるデータについては「プライバシーポリシー」をご覧ください。</p>
+</section>
+<section><h2>2. 写真と記録</h2>
+<p>写真や記録に関する権利は、引き続き利用者または元の権利者に帰属します。利用者は、選択した操作に必要な範囲で、Cloudiaryが対象のコンテンツを保存、複製、サイズ変更、表示すること、および同期や識別の利用時に処理のため該当するサービスに送信することを許諾します。この許諾はこれらの機能の提供に限られ、所有権の移転や、一般公開または広告に使用する権利の付与を伴いません。</p>
+<p>利用する権利のあるコンテンツのみを扱ってください。写真の内容や元のファイルの情報に他の方が関係する場合は、事前に必要な許可を得て、共有前に写っている人物や文字、位置情報をご確認ください。サインインや本規約への同意は、第三者のAIサービスに個人情報を提供する際に必要な個別の許可に代わるものではありません。</p>
+</section>
+<section><h2>3. 識別結果と訂正</h2>
+<p>雲の重なり方、光の加減、構図によって識別結果は変わります。分類や写真に添える文章が正確でない場合は、結果画面で分類を修正したり、手動で分類したりできます。識別結果や雲の解説は記録と学習のためのものです。<strong>専門的な気象予報、気象警報、安全に関わる判断には使用しないでください。</strong></p>
+</section>
+<section id="ja-membership"><h2>4. 識別回数と会員プラン</h2>
+<p>コレクション、雲の解説、ウィジェット、すべてのレシートのスタイルは、どなたでも利用できます。同じCloudiaryアカウントでは、複数のデバイスで識別回数を共有します。現在の識別回数は、無料では全利用期間を通じて計5回、月間プランでは毎月60回、年間プランでは毎月150回です。年間プランは年払いで、識別回数は毎月更新されます。未使用分は翌月に繰り越されず、同じ利用期間中にアップグレードしても使用済みの回数はリセットされません。購入前に「会員プラン」で識別回数を、App Storeの確認画面で料金と更新周期をご確認ください。</p>
+<p>生涯コレクターには初回のみ365回分の識別が含まれ、毎年の補充はありません。追加パックは30回分と100回分で、繰り返し購入できます。いずれも使用期限はありません。契約中は月ごとの回数、未契約時は残りの無料回数を先に使用し、その後で無期限の回数を使用します。購入を復元しても使用済みの回数は戻りません。</p>
+<p>提供開始後14日以内に初めて会員プランを開いた対象アカウントは、初回表示から72時間、生涯コレクターを選べます。購入後または期限後は表示されません。生涯コレクターも別途定期購読できます。買い切り購入で既存の定期購読は解約されません。購入済み追加パックの残高は元のアカウントでサーバーに記録されます。返金や取消時は該当する特典と残り回数が調整されます。</p>
+<p><strong>ゲートウェイで識別が正常に完了すると、1回として数えます。</strong> 処理中は一時的に1回分を確保することがあります。識別できなかった場合や処理に失敗した場合は回数を消費しません。1枚の写真で複数の種類を識別しても1回分です。アプリがタイムアウトしたり通信が途切れたりしても、ゲートウェイでは識別が完了し、回数が消費されている場合があります。まずは元の画面で再試行してください。同じアカウント、同じリクエスト、同じ写真であれば、識別成功後24時間以内はキャッシュした結果を再利用でき、回数は重複して消費されません。新たなリクエストで識別に成功した場合は、別途1回分を消費します。</p>
+</section>
+<section><h2>5. 購入・更新・返金</h2>
+<p>お支払いはApp Storeが処理します。取引と購入に紐づくアカウントの確認が済み、識別回数が同期されると、会員特典が表示されます。承認待ち、通信障害、プラン変更などにより、反映が遅れることがあります。支払い後も特典が反映されない場合は、元のCloudiaryアカウントと購入時のApple Accountを使い、「設定」→「購入を復元」から再試行してください。解決しない場合は、重複購入を避けるため、再度購入せずにお問い合わせください。</p>
+<p>サブスクリプションの有効期限が切れる前に、Apple Accountの「サブスクリプション」で自動更新を停止できます。停止後も通常は支払い済みの期間が終了するまで利用できます。自動更新を停止しても自動的に返金されることはありません。返金はAppleに申請できます。返金の可否はAppleの判断と適用法令に従います。返金、購入の取り消し、期間満了により、特典が変わる場合があります。</p>
+<p><a href="https://support.apple.com/ja-jp/118428">サブスクリプションを管理</a> · <a href="https://support.apple.com/ja-jp/118223">返金を申請</a></p>
+</section>
+<section><h2>6. 同期とバックアップ</h2>
+<p><strong>削除操作も他のデバイスに同期されます。</strong> 同期をオフにしても、クラウド上のコピーは削除されません。未分類の写真を同期するには、別途設定が必要です。デバイスの変更、サインアウト、アプリの削除、アカウントの削除を行う前に、同期が完了したことを確認し、大切な写真は別の場所にも保存してください。デバイスの故障、空き容量の不足、同期の競合、デバイス上のデータの消去などにより、データが失われることがあります。</p>
+</section>
+<section><h2>7. 利用上のルールと知的財産権</h2>
+<p>違法なコンテンツや他者の権利を侵害するコンテンツのアップロード、無関係なコンテンツの処理を目的とした識別サービスの悪用、他人のアカウントの不正使用、利用回数の計上を免れる行為、サービスの安全性を損なう行為は禁止されています。Cloudiaryのブランドマーク、画面デザイン、独自に作成したコードは開発者に帰属します。第三者の素材に関する権利は各権利者に帰属し、利用にはそれぞれのライセンスが適用されます。</p>
+</section>
+<section><h2>8. サービスの変更と責任</h2>
+<p>メンテナンス、通信障害、システムや第三者のサービスの変更により、一部の機能に影響が出る場合があります。サービスの停止や会員特典の不具合が発生した場合は、サポートにご連絡のうえ、調査に必要な情報をお知らせください。各当事者は適用法令に従い、それぞれの責任を負います。<strong>本規約は、法令により認められる消費者の権利を制限するものではなく、法令上免除できない責任を免除するものでもありません。</strong></p>
+</section>
+<section><h2>9. 未成年者と紛争の解決</h2>
+<p>未成年の方は、保護者と一緒に本規約と「プライバシーポリシー」を読み、保護者の指導のもとでご利用ください。法令上必要な場合は、特に写真のアップロードやサブスクリプションの購入の前に、あらかじめ保護者の同意を得てください。</p>
+<p>本規約および紛争の解決には、お住まいの地域の消費者保護に関する強行規定を含め、利用者に適用される法令が適用されます。紛争が生じた場合は、まず当方に連絡して話し合うことができます。また、法令に従って苦情を申し立てたり、調停を申し立てたり、管轄権を有する裁判所に訴えを提起したりすることもできます。</p>
+</section>
+<section><h2>10. 規約の更新とお問い合わせ</h2>
+<p>最新の利用規約と更新日は、アプリ内およびサポートサイトに掲載します。重要な権利や特典に関わる変更については、適用法令に従ってお知らせします。利用規約、会員プラン、サービスに関するご質問は、Cloudiaryまでお問い合わせください。</p>
+<p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
+</section>
+<section><h2>11. サードパーティのライセンス</h2>
+<p>Cloudiary RoundはChillRoundF（© 2023 ChillType）の字形のメトリクスを調整したフォントです。適用ライセンスは <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a> です。</p>
+<p>CloudiaryにはピクセルフォントのConcise Pixel 10（© 2026 <a href="https://github.com/yzdnn">yzdnn</a>）が組み込まれています。BoutiqueBitmap9x9、M+ BITMAP FONTS、BestTen-DOTなどのオープンソースのビットマップフォントを組み合わせたもので、適用ライセンスは <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a> です。</p>
+<p>アプリの画面には <a href="https://github.com/dqev/reicon#credits">Reicon</a>（© 2025 REICON）のアイコンを使用しています。適用ライセンスは <a href="https://opensource.org/license/mit">MIT License</a> です。</p>
+<p>雲の作例写真はWikimedia CommonsおよびFlickrから取得しました。パブリックドメイン、CC0の作品のほか、以下に記載するクレジット表示が必要なクリエイティブ・コモンズ（CC BY／CC BY-SA）の作品が含まれます。写真は表示に合わせてサイズを変更し、圧縮しています。</p>
+<p class="credit">22度ハロ · Sanskritidubey<br><a href="https://commons.wikimedia.org/wiki/File:Sun_halo_with_flower_silhouette.jpg">Sun halo with flower silhouette</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">アーチ雲 · Thomas Bresson from Belfort, France<br><a href="https://commons.wikimedia.org/wiki/File:Arcus_cloud_(14639664417).jpg">Arcus cloud (14639664417)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">荒底雲 · Azmanova Natalia<br><a href="https://commons.wikimedia.org/wiki/File:Undulatus_asperitas_Bustubaevo_village_Bashkortostan_Russia.jpg">Undulatus asperitas Bustubaevo village Bashkortostan Russia</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">笠雲 · simonsimages<br><a href="https://commons.wikimedia.org/wiki/File:Banner_Cloud_formation_on_the_Matterhorn.jpg">Banner Cloud formation on the Matterhorn</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">穴あき雲 · ozz13x<br><a href="https://commons.wikimedia.org/wiki/File:Fallstreak_hole.jpg">Fallstreak hole</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">巻積雲 · Winniepix<br><a href="https://commons.wikimedia.org/wiki/File:A_mackerel_sky_at_Capbreton,_France_(52427725125).jpg">A mackerel sky at Capbreton, France (52427725125)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">巻層雲 · Cristian Martín<br><a href="https://commons.wikimedia.org/wiki/File:2015_04_09_23_23_20_2_Jpg_(112274519).jpeg">2015 04 09 23 23 20 2 Jpg (112274519)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">光環 · Krzysiu<br><a href="https://commons.wikimedia.org/wiki/File:Moon_halo_22_in_Poland.jpg">Moon halo 22 in Poland</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">消滅飛行機雲 · i eated a cookie<br><a href="https://www.flickr.com/photos/41057838@N00/3758966781">https://www.flickr.com/photos/41057838@N00/3758966781</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">二重雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulus-altocumulus_undulatus_duplicatus_1.jpg">Stratocumulus-altocumulus undulatus duplicatus 1</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">毛状雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_fibratus_(28112021).jpg">Cirrus fibratus (28112021)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">房状雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_001.jpg">Altocumulus floccus 001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">光輪 · Mike McBey<br><a href="https://commons.wikimedia.org/wiki/File:Double_Glory_(40205465682).jpg">Double Glory (40205465682)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">馬蹄渦 · GerritR<br><a href="https://commons.wikimedia.org/wiki/File:Horseshoe_Vortex_in_Fulda_I_(cropped).jpg">Horseshoe Vortex in Fulda I (cropped)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<p class="credit">蜂の巣状雲 · Franz van Duns<br><a href="https://commons.wikimedia.org/wiki/File:2023-07-22_-_Cirrocumulus_lacunosus_-_solitary_cloud_-_zenith_-_DSG1929-1.jpg">2023-07-22 - Cirrocumulus lacunosus - solitary cloud - zenith - DSG1929-1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">ちぎれ雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Scud_cloud_in_cumulonimbus_cloud.png">Scud cloud in cumulonimbus cloud</a> · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a></p>
+<p class="credit">放射状雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulusradiatus001.jpg">Stratocumulusradiatus001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">虹の光芒 · Dirk Pons<br><a href="https://commons.wikimedia.org/wiki/File:Wagon_wheel_spoke_rainbow_with_antisolar_rays.jpg">Wagon wheel spoke rainbow with antisolar rays</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">反射虹 · Anthony DeLorenzo from Whitehorse, Yukon, Canada<br><a href="https://commons.wikimedia.org/wiki/File:Triple_Rainbow_(7788896284).jpg">Triple Rainbow (7788896284)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">密巻雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_spissatus_cumulonimbogenitus_2.jpg">Cirrus spissatus cumulonimbogenitus 2</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">層積雲 · Chi King<br><a href="https://commons.wikimedia.org/wiki/File:500px_photo_(188691473).jpeg">500px photo (188691473)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">かぎ状雲 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_cloud_(mare&#x27;s_tail_cloud)_(late_afternoon,_10_June_2015)_(Virginia,_Minnesota,_USA)_3_(23486498695).jpg">Cirrus uncinus cloud (mare&#x27;s tail cloud) (late afternoon, 10 June 2015) (Virginia, Minnesota, USA) 3 (23486498695)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">ベール雲 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cumulus_velum_cloud_(9_August_2016)_(Yellowstone,_Wyoming,_USA)_1_(31012628894).jpg">Cumulus velum cloud (9 August 2016) (Yellowstone, Wyoming, USA) 1 (31012628894)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">肋骨雲 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:ThinCirrusvertebratus.jpg">ThinCirrusvertebratus</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+</section>
+</article><footer><div><a href="./index.html#ja">サポート</a><a href="./privacy.html#ja">プライバシーポリシー</a><a href="#ja">先頭へ</a></div><small>© 2026 Cloudiary</small></footer></div>
+<div class="edition" id="ko" lang="ko">
+<header><nav aria-label="이용 약관"><a class="brand" href="./index.html#ko">Cloudiary</a>
+<a href="./index.html#ko">고객 지원</a>
+<details><summary>한국어</summary><div><a hreflang="zh-Hans" lang="zh-Hans" href="#zh">简体中文</a><a hreflang="en" lang="en" href="#en">English</a><a hreflang="zh-Hant" lang="zh-Hant" href="#zh-Hant">繁體中文</a><a hreflang="ja" lang="ja" href="#ja">日本語</a></div></details></nav></header>
+<article aria-labelledby="ko-title"><div class="title"><time datetime="2026-12-26">2026년 12월 26일 업데이트</time><h1 id="ko-title">이용 약관</h1></div>
+<section><h2>중요 안내</h2>
+<p>Cloudiary에 오신 것을 환영합니다. 사진이 누구에게 전송되는지, 구독은 어떻게 갱신되는지, 로그아웃 전에 무엇을 백업해야 하는지 확인해 주세요. 개인정보 처리 방식과 선택할 수 있는 사항은 개인정보 처리방침을 참고해 주세요.</p>
+<p><strong>AI 식별은 선택 사항입니다.</strong> 식별을 시작하거나 다시 시도하면 선택한 사진 한 장의 축소 사본이 Cloudiary 게이트웨이를 거쳐 외부 AI 식별 서비스로 전송됩니다. 이 서비스는 구름의 종류와 대기 광학 현상을 식별하고 짧은 감상 글을 작성합니다. 직접 분류할 때는 식별 서비스로 사진을 전송하지 않습니다. 정보를 받는 곳과 처리 방식은 개인정보 처리방침 제1절과 제2절을 참고해 주세요.</p>
+<p><strong>구독은 자동으로 갱신됩니다.</strong> 로그아웃하거나 계정을 삭제해도 구독은 취소되지 않습니다. <strong>로그아웃하기 전에 먼저 백업해 주세요.</strong> 이 기기에서 아직 동기화되지 않은 내용은 복구하지 못할 수 있습니다.</p>
+</section>
+<section><h2>1. 적용 범위와 계정</h2>
+<p>이 약관은 Cloudiary의 촬영, 가져오기, 식별, 컬렉션, 구름 해설, 사진 영수증, 위젯, 동기화 및 멤버십 서비스에 적용됩니다. 로그인을 건너뛰어도 이 기기에서 이용할 수 있는 컬렉션과 구름 해설을 볼 수 있습니다. 촬영, 식별, 멤버십, 동기화 등의 기능을 이용하려면 Apple로 로그인해야 합니다. 식별과 동기화에는 인터넷 연결이 필요합니다.</p>
+<p>Apple 계정과 기기를 안전하게 관리해 주세요. ‘설정 → 내 계정’에서 로그아웃하거나 계정을 삭제할 수 있습니다. 두 경우 모두 이 기기의 앱에 저장된 사진, 기록, 임시 저장 항목이 삭제됩니다. 로그아웃한 후에는 다시 로그인할 수 있습니다. <strong>계정 삭제는 되돌릴 수 없으며</strong> 모든 기기의 식별 세션도 무효화됩니다. 어떤 데이터가 남는지는 개인정보 처리방침을 참고해 주세요.</p>
+</section>
+<section><h2>2. 사진과 기록</h2>
+<p>사진과 기록에 대한 권리는 사용자 또는 원래 권리자에게 있습니다. 사용자는 자신이 선택한 작업을 수행하는 데 필요한 범위에서 Cloudiary가 관련 콘텐츠를 저장, 복제, 크기 조정 및 표시하고, 동기화나 식별 기능을 이용할 때 해당 서비스로 전송해 처리하도록 허용합니다. 이 허락은 해당 기능 제공에만 적용되며 소유권을 이전하거나 공개 게시 또는 광고에 사용할 권리를 부여하지 않습니다.</p>
+<p>사용할 권리가 있는 콘텐츠만 처리해 주세요. 사진이나 원본 파일 정보에 다른 사람의 정보가 포함된 경우 먼저 필요한 허락을 받고, 공유하기 전에 사진 속 인물과 글자, 위치 정보를 확인해 주세요. 로그인하거나 이 약관에 동의하는 것으로 외부 AI 서비스에 개인정보를 제공하는 데 필요한 별도 동의를 대신할 수 없습니다.</p>
+</section>
+<section><h2>3. 식별 결과와 수정</h2>
+<p>구름이 겹친 정도, 빛, 구도에 따라 판단이 달라질 수 있습니다. 분류와 감상 글이 정확하지 않을 수 있으며 결과 화면에서 오류를 수정하거나 직접 분류할 수 있습니다. 식별 결과와 구름 해설은 기록과 학습을 위한 자료입니다. <strong>전문 기상 예보, 기상 경보 또는 안전에 관한 의사 결정에 사용하지 마세요.</strong></p>
+</section>
+<section id="ko-membership"><h2>4. 식별 횟수와 멤버십</h2>
+<p>모든 사용자가 컬렉션, 구름 해설, 위젯과 모든 사진 영수증 스타일을 이용할 수 있습니다. 같은 Cloudiary 계정을 사용하는 기기에서는 식별 횟수를 공유합니다. 현재 무료 이용 횟수는 평생 총 5회이며, 월간 멤버십은 매월 60회, 연간 멤버십은 매월 150회입니다. 연간 멤버십은 매년 결제되며 횟수는 매월 갱신됩니다. 남은 횟수는 다음 달로 이월되지 않으며 같은 이용 기간에 업그레이드해도 이미 사용한 횟수는 초기화되지 않습니다. 구입하기 전에 멤버십 화면에서 이용 횟수를, App Store 확인 화면에서 가격과 결제 주기를 확인해 주세요.</p>
+<p>평생 컬렉터는 인식 365회를 한 번 제공하며 매년 충전되지 않습니다. 30회와 100회 팩은 반복 구매할 수 있습니다. 모두 사용 기한이 없습니다. 구독 중에는 이번 달 횟수를, 미구독 시에는 남은 무료 횟수를 먼저 사용한 후 무기한 횟수를 사용합니다. 구매를 복원해도 이미 사용한 횟수는 다시 지급되지 않습니다.</p>
+<p>출시 후 14일 이내에 처음 멤버십 화면을 연 대상 계정은 그때부터 72시간 동안 평생 수집가를 선택할 수 있습니다. 구매 후 또는 기한이 지나면 해당 옵션은 숨겨집니다. 평생 수집가도 별도로 구독할 수 있으며 일회성 구매로 기존 구독이 해지되지는 않습니다. 구매 완료된 추가 팩의 잔여 횟수는 원래 계정으로 서버에서 관리합니다. 환불 또는 취소 시 해당 혜택과 잔여 횟수가 조정됩니다.</p>
+<p><strong>게이트웨이에서 식별을 성공적으로 완료하면 이용 횟수가 차감됩니다.</strong> 처리 중에는 1회분이 일시적으로 보류될 수 있습니다. 식별 대상이 없거나 처리에 실패하면 차감되지 않으며, 한 사진에서 여러 종류가 식별되어도 1회만 차감됩니다. 앱의 대기 시간이 초과되거나 연결이 끊겨도 게이트웨이에서는 이미 식별이 완료되어 횟수가 차감되었을 수 있습니다. 먼저 원래 화면에서 다시 시도해 주세요. 계정, 요청, 사진이 모두 같으면 식별 성공 후 24시간 동안 추가 차감 없이 캐시된 결과를 다시 받을 수 있습니다. 새로 보낸 요청이 성공하면 별도로 차감됩니다.</p>
+</section>
+<section><h2>5. 구입, 갱신 및 환불</h2>
+<p>결제는 App Store에서 처리합니다. 거래와 해당 거래가 귀속된 계정을 확인하고 이용 횟수를 동기화한 후에 멤버십 혜택이 표시됩니다. 승인 대기, 네트워크 오류 또는 요금제 변경으로 인해 적용이 지연될 수 있습니다. 결제 후에도 혜택이 표시되지 않으면 기존 Cloudiary 계정과 구입에 사용한 Apple 계정으로 ‘설정 → 구입 항목 복원’에서 다시 시도해 주세요. 문제가 계속되면 중복으로 구입하지 말고 문의해 주세요.</p>
+<p>구독이 만료되기 전에 Apple 계정의 ‘구독’에서 자동 갱신을 취소할 수 있습니다. 취소한 후에도 일반적으로 이미 결제한 기간이 끝날 때까지 이용할 수 있습니다. 자동 갱신을 취소해도 자동으로 환불되지는 않습니다. Apple에 환불을 요청할 수 있으며 결과는 Apple의 처리와 관련 법률에 따라 결정됩니다. 환불, 거래 취소 또는 구독 만료로 혜택이 달라질 수 있습니다.</p>
+<p><a href="https://support.apple.com/ko-kr/118428">구독 관리</a> · <a href="https://support.apple.com/ko-kr/118223">환불 요청</a></p>
+</section>
+<section><h2>6. 동기화와 백업</h2>
+<p><strong>삭제한 내용도 다른 기기에 동기화됩니다.</strong> 동기화를 꺼도 클라우드에 있는 사본은 삭제되지 않습니다. 미분류 사진의 동기화는 별도로 켜야 합니다. 기기 변경, 로그아웃, 앱 삭제 또는 계정 삭제 전에 동기화가 완료되었는지 확인하고 중요한 사진을 별도로 저장해 주세요. 기기 고장, 저장 공간 부족, 동기화 충돌 또는 기기 내 데이터 정리로 데이터가 손실될 수 있습니다.</p>
+</section>
+<section><h2>7. 이용 수칙과 지식 재산권</h2>
+<p>불법 콘텐츠나 타인의 권리를 침해하는 콘텐츠를 업로드하거나, 식별과 무관한 콘텐츠를 처리하는 데 서비스를 악용하거나, 다른 사람의 계정을 도용하거나, 이용 횟수 집계를 우회하거나, 서비스 보안을 위협하는 행위를 해서는 안 됩니다. Cloudiary의 브랜드 표장, 인터페이스 디자인 및 자체 개발 코드에 대한 권리는 개발자에게 있습니다. 타사 자료에 대한 권리는 해당 권리자에게 있으며 이용 시 각 라이선스를 준수해야 합니다.</p>
+</section>
+<section><h2>8. 서비스 변경 및 책임</h2>
+<p>유지 보수, 네트워크 장애, 시스템이나 외부 서비스의 변경으로 일부 기능에 영향이 있을 수 있습니다. 서비스가 중단되거나 혜택에 문제가 생기면 고객 지원팀에 문의하고 문제 확인에 필요한 정보를 제공해 주세요. 각 당사자는 관련 법률에 따라 책임을 집니다. <strong>이 약관은 법률에 따라 보장되는 소비자의 권리를 제한하지 않으며 법적으로 면제될 수 없는 책임을 면제하지 않습니다.</strong></p>
+</section>
+<section><h2>9. 미성년자 및 분쟁 해결</h2>
+<p>미성년자는 보호자와 함께 이 약관과 개인정보 처리방침을 읽고 보호자의 지도 아래 서비스를 이용해 주세요. 법률상 보호자의 동의가 필요한 경우, 특히 사진을 업로드하거나 구독을 구입하기 전에 먼저 동의를 받아 주세요.</p>
+<p>이 약관과 분쟁 해결에는 해당 지역의 강행적 소비자 보호 규정을 포함해 사용자에게 적용되는 법률이 적용됩니다. 분쟁이 발생하면 먼저 저희에게 연락해 협의하거나, 법에 따라 민원을 제기하거나 조정을 신청하거나 관할 법원에 소송을 제기할 수 있습니다.</p>
+</section>
+<section><h2>10. 약관 변경 및 문의</h2>
+<p>최신 약관과 업데이트 날짜는 앱과 지원 웹사이트에서 확인할 수 있습니다. 주요 권익에 영향을 미치는 변경 사항은 관련 법률에 따라 알려 드립니다. 약관, 멤버십 또는 서비스에 관한 질문은 Cloudiary에 문의해 주세요.</p>
+<p><a href="mailto:cloudiaryapp@gmail.com">cloudiaryapp@gmail.com</a></p>
+</section>
+<section><h2>11. 타사 라이선스</h2>
+<p>Cloudiary Round는 ChillRoundF(© 2023 ChillType)의 글자 크기와 간격을 조정한 글꼴입니다. 적용 라이선스는 <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>입니다.</p>
+<p>Cloudiary에는 픽셀 글꼴 Concise Pixel 10(© 2026 <a href="https://github.com/yzdnn">yzdnn</a>)이 포함되어 있습니다. 이 글꼴은 BoutiqueBitmap9x9, M+ BITMAP FONTS, BestTen-DOT 등의 오픈 소스 비트맵 글꼴을 결합한 것으로, 적용 라이선스는 <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>입니다.</p>
+<p>앱 인터페이스에는 <a href="https://github.com/dqev/reicon#credits">Reicon</a>(© 2025 REICON) 아이콘을 사용합니다. 적용 라이선스는 <a href="https://opensource.org/license/mit">MIT License</a>입니다.</p>
+<p>구름의 예시 사진은 Wikimedia Commons와 Flickr에서 가져왔습니다. 퍼블릭 도메인 및 CC0 작품과 아래에 출처를 표시한 크리에이티브 커먼즈(CC BY / CC BY-SA) 작품이 포함됩니다. 사진은 화면에 맞게 크기를 조정하고 압축했습니다.</p>
+<p class="credit">22도 무리 · Sanskritidubey<br><a href="https://commons.wikimedia.org/wiki/File:Sun_halo_with_flower_silhouette.jpg">Sun halo with flower silhouette</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">아치구름 · Thomas Bresson from Belfort, France<br><a href="https://commons.wikimedia.org/wiki/File:Arcus_cloud_(14639664417).jpg">Arcus cloud (14639664417)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">아스페리타스 구름 · Azmanova Natalia<br><a href="https://commons.wikimedia.org/wiki/File:Undulatus_asperitas_Bustubaevo_village_Bashkortostan_Russia.jpg">Undulatus asperitas Bustubaevo village Bashkortostan Russia</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">산모자구름 · simonsimages<br><a href="https://commons.wikimedia.org/wiki/File:Banner_Cloud_formation_on_the_Matterhorn.jpg">Banner Cloud formation on the Matterhorn</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">구멍구름 · ozz13x<br><a href="https://commons.wikimedia.org/wiki/File:Fallstreak_hole.jpg">Fallstreak hole</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">권적운 · Winniepix<br><a href="https://commons.wikimedia.org/wiki/File:A_mackerel_sky_at_Capbreton,_France_(52427725125).jpg">A mackerel sky at Capbreton, France (52427725125)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">권층운 · Cristian Martín<br><a href="https://commons.wikimedia.org/wiki/File:2015_04_09_23_23_20_2_Jpg_(112274519).jpeg">2015 04 09 23 23 20 2 Jpg (112274519)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">광환 · Krzysiu<br><a href="https://commons.wikimedia.org/wiki/File:Moon_halo_22_in_Poland.jpg">Moon halo 22 in Poland</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">소산 비행운 · i eated a cookie<br><a href="https://www.flickr.com/photos/41057838@N00/3758966781">https://www.flickr.com/photos/41057838@N00/3758966781</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">이중운 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulus-altocumulus_undulatus_duplicatus_1.jpg">Stratocumulus-altocumulus undulatus duplicatus 1</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">섬유구름 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_fibratus_(28112021).jpg">Cirrus fibratus (28112021)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">수술구름 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_001.jpg">Altocumulus floccus 001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">브로켄의 광륜 · Mike McBey<br><a href="https://commons.wikimedia.org/wiki/File:Double_Glory_(40205465682).jpg">Double Glory (40205465682)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">말발굽 소용돌이 · GerritR<br><a href="https://commons.wikimedia.org/wiki/File:Horseshoe_Vortex_in_Fulda_I_(cropped).jpg">Horseshoe Vortex in Fulda I (cropped)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<p class="credit">벌집구름 · Franz van Duns<br><a href="https://commons.wikimedia.org/wiki/File:2023-07-22_-_Cirrocumulus_lacunosus_-_solitary_cloud_-_zenith_-_DSG1929-1.jpg">2023-07-22 - Cirrocumulus lacunosus - solitary cloud - zenith - DSG1929-1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">조각구름 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Scud_cloud_in_cumulonimbus_cloud.png">Scud cloud in cumulonimbus cloud</a> · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a></p>
+<p class="credit">방사상운 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Stratocumulusradiatus001.jpg">Stratocumulusradiatus001</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">바퀴살 무지개 · Dirk Pons<br><a href="https://commons.wikimedia.org/wiki/File:Wagon_wheel_spoke_rainbow_with_antisolar_rays.jpg">Wagon wheel spoke rainbow with antisolar rays</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p class="credit">반사무지개 · Anthony DeLorenzo from Whitehorse, Yukon, Canada<br><a href="https://commons.wikimedia.org/wiki/File:Triple_Rainbow_(7788896284).jpg">Triple Rainbow (7788896284)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">짙은권운 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_spissatus_cumulonimbogenitus_2.jpg">Cirrus spissatus cumulonimbogenitus 2</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">층적운 · Chi King<br><a href="https://commons.wikimedia.org/wiki/File:500px_photo_(188691473).jpeg">500px photo (188691473)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+<p class="credit">낚시구름 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_cloud_(mare&#x27;s_tail_cloud)_(late_afternoon,_10_June_2015)_(Virginia,_Minnesota,_USA)_3_(23486498695).jpg">Cirrus uncinus cloud (mare&#x27;s tail cloud) (late afternoon, 10 June 2015) (Virginia, Minnesota, USA) 3 (23486498695)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">베일구름 · James St. John<br><a href="https://commons.wikimedia.org/wiki/File:Cumulus_velum_cloud_(9_August_2016)_(Yellowstone,_Wyoming,_USA)_1_(31012628894).jpg">Cumulus velum cloud (9 August 2016) (Yellowstone, Wyoming, USA) 1 (31012628894)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+<p class="credit">늑골운 · Rollcloud<br><a href="https://commons.wikimedia.org/wiki/File:ThinCirrusvertebratus.jpg">ThinCirrusvertebratus</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+</section>
+</article><footer><div><a href="./index.html#ko">고객 지원</a><a href="./privacy.html#ko">개인정보 처리방침</a><a href="#ko">맨 위로</a></div><small>© 2026 Cloudiary</small></footer></div>
+</body></html>
